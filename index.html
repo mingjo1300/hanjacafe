@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#2b192e">
+<title>HANJA SWEET CAFE · 동화풍 픽셀 한자 카페</title>
+<style>
+  :root {
+    --bg: #241527;
+    --card: #331e38;
+    --card2: #422748;
+    --pink: #ff7eb6;
+    --pink-deep: #e05297;
+    --gold: #ffd166;
+    --mint: #5ce1a6;
+    --sky: #64dfdf;
+    --red: #ff6b6b;
+    --cream: #fff5f8;
+    --muted: #cbb2c9;
+    --border: #593661;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; }
+  body {
+    margin: 0; padding: 0;
+    font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif;
+    background: var(--bg); color: var(--cream);
+    display: flex; justify-content: center;
+    min-height: 100dvh;
+  }
+  .app {
+    width: 100%; max-width: 480px;
+    min-height: 100dvh;
+    display: flex; flex-direction: column;
+    position: relative;
+    background: linear-gradient(180deg, #241527 0%, #2f1b34 100%);
+  }
+
+  /* Pixel Rendering Helper */
+  .px-canvas {
+    image-rendering: -moz-crisp-edges;
+    image-rendering: -webkit-crisp-edges;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+
+  /* Header */
+  .header {
+    padding: 11px 14px 9px;
+    background: rgba(36, 21, 39, 0.96);
+    border-bottom: 2px solid var(--border);
+    position: sticky; top: 0; z-index: 20;
+  }
+  .header-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+  .cafe-badge {
+    display: flex; align-items: center; gap: 5px;
+    font-weight: 900; font-size: 14px; color: #fff;
+    cursor: pointer; padding: 4px 9px; border-radius: 10px;
+    background: rgba(255, 126, 182, 0.16);
+    border: 1.5px solid rgba(255, 126, 182, 0.4);
+    max-width: 54%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+  }
+  .header-right { display: flex; align-items: center; gap: 6px; }
+  .money-box {
+    background: rgba(255, 209, 102, 0.18);
+    border: 1.5px solid rgba(255, 209, 102, 0.5);
+    color: var(--gold);
+    font-weight: 900; font-size: 13px;
+    padding: 4px 10px; border-radius: 20px;
+  }
+  .admin-gear {
+    width: 30px; height: 30px; border-radius: 9px;
+    background: #3b2240; border: 1.5px solid #623c6b;
+    color: #d8bfd8; font-size: 14px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .xp-row {
+    margin-top: 7px; display: flex; align-items: center; gap: 7px;
+    font-size: 11px; color: var(--muted);
+  }
+  .lv-pill {
+    background: var(--pink); color: #2b1024;
+    font-weight: 900; padding: 2px 7px; border-radius: 6px; font-size: 10px;
+  }
+  .streak-pill {
+    background: rgba(92, 225, 166, 0.18); color: var(--mint);
+    border: 1px solid rgba(92, 225, 166, 0.4);
+    font-weight: 800; padding: 1px 6px; border-radius: 6px; font-size: 10px;
+  }
+  .xp-bar { flex: 1; height: 7px; background: #46294d; border-radius: 99px; overflow: hidden; }
+  .xp-fill { height: 100%; background: linear-gradient(90deg, #ff7eb6, #ffd166); width: 0%; transition: width 0.35s ease; }
+
+  /* Main */
+  .main { flex: 1; padding: 12px 14px 88px; overflow-y: auto; }
+  .section-title {
+    font-size: 13px; font-weight: 900; color: var(--pink);
+    margin: 10px 0 8px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .card {
+    background: var(--card); border: 1.5px solid var(--border);
+    border-radius: 16px; padding: 12px 13px; margin-bottom: 11px;
+  }
+
+  /* Pixel Showroom Hub */
+  .pixel-hub {
+    background: #2d1933; border: 2px solid #6b3f75;
+    border-radius: 18px; padding: 10px; margin-bottom: 11px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  }
+  .ph-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px; }
+  .ph-tab {
+    background: #3d2345; border: 1.5px solid #5c3766; color: var(--muted);
+    border-radius: 10px; padding: 7px 4px; font-size: 12px; font-weight: 800; cursor: pointer;
+  }
+  .ph-tab.active {
+    background: rgba(255, 126, 182, 0.22); border-color: var(--pink); color: #fff;
+  }
+  .ph-stage {
+    background: #1b0f21; border: 2px solid #593661; border-radius: 12px;
+    overflow: hidden; position: relative;
+  }
+  .ph-canvas {
+    width: 100%; height: auto; display: block;
+  }
+  .ph-footer {
+    margin-top: 8px; display: flex; justify-content: space-between; align-items: center;
+    font-size: 11.5px; color: #f3d9e8;
+  }
+  .branch-btn {
+    background: linear-gradient(90deg, #ff7eb6, #ffb347);
+    color: #2b1024; border: none; border-radius: 8px;
+    padding: 5px 10px; font-size: 11px; font-weight: 900; cursor: pointer;
+  }
+  .branch-btn.locked {
+    background: #422748; color: var(--muted); border: 1px solid #623c6b;
+  }
+
+  /* Customer Event Banner */
+  .event-banner {
+    border-radius: 15px; padding: 12px 13px; margin-bottom: 11px;
+    display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    border: 2px solid var(--gold);
+    background: linear-gradient(135deg, #4a263e 0%, #5c2b44 100%);
+  }
+  .event-banner.critic {
+    border-color: var(--sky);
+    background: linear-gradient(135deg, #273454 0%, #31436b 100%);
+  }
+  .ev-title { font-size: 14px; font-weight: 900; color: #fff; margin-bottom: 2px; }
+  .ev-desc { font-size: 11.5px; color: #f8e1ee; line-height: 1.35; }
+  .ev-actions { display: flex; flex-direction: column; gap: 5px; flex-shrink: 0; }
+  .ev-btn {
+    border: none; border-radius: 9px; padding: 8px 11px;
+    font-size: 12px; font-weight: 900; cursor: pointer;
+    background: var(--gold); color: #2b1500;
+  }
+  .event-banner.critic .ev-btn { background: var(--sky); color: #082032; }
+  .ev-sub-btn {
+    background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.28);
+    border-radius: 7px; padding: 4px 8px; font-size: 10px; font-weight: 700; cursor: pointer;
+  }
+
+  /* Branch Tabs */
+  .branch-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 10px; }
+  .b-tab {
+    background: #331e38; border: 1.5px solid #593661; color: var(--muted);
+    border-radius: 11px; padding: 8px 4px; text-align: center; cursor: pointer;
+  }
+  .b-tab.active { border-color: var(--pink); background: rgba(255, 126, 182, 0.18); color: #fff; }
+  .b-tab strong { display: block; font-size: 12px; }
+  .b-tab span { font-size: 10px; }
+
+  /* Menu Development Cards */
+  .menu-card {
+    background: var(--card); border: 1.5px solid var(--border);
+    border-radius: 16px; padding: 13px; margin-bottom: 10px;
+  }
+  .menu-card.done { border-color: var(--mint); background: linear-gradient(135deg, #27333d 0%, #2d3e47 100%); }
+  .menu-card.locked { opacity: 0.52; }
+  .menu-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; gap: 8px; }
+  .menu-title-wrap { display: flex; align-items: center; gap: 8px; }
+  .menu-px-box {
+    width: 34px; height: 34px; border-radius: 8px;
+    background: #201224; border: 1.5px solid #6b3f75;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .menu-name { font-size: 15px; font-weight: 900; color: #fff; }
+  .menu-status {
+    font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 99px;
+    background: rgba(255, 126, 182, 0.18); color: var(--pink); white-space: nowrap;
+  }
+  .menu-card.done .menu-status { background: rgba(92, 225, 166, 0.2); color: var(--mint); }
+  .hanja-row { display: flex; gap: 5px; margin: 7px 0 9px; flex-wrap: wrap; }
+  .hz-pill {
+    background: #221326; border: 1px solid #593661; border-radius: 8px;
+    padding: 4px 7px; font-size: 11.5px; color: #f5dfeb;
+  }
+  .hz-pill b { font-size: 14px; color: var(--gold); margin-right: 3px; font-family: 'Batang', 'Noto Serif KR', serif; }
+
+  .bake-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-bottom: 10px; }
+  .b-step {
+    background: #221326; border-radius: 6px; padding: 5px 2px;
+    text-align: center; font-size: 10px; font-weight: 800; color: #8c6d8a;
+    border: 1px solid #45284d;
+  }
+  .b-step.done { background: rgba(92, 225, 166, 0.18); color: var(--mint); border-color: rgba(92, 225, 166, 0.45); }
+  .b-step.curr { background: rgba(255, 209, 102, 0.2); color: var(--gold); border-color: var(--gold); }
+
+  .bake-btn {
+    width: 100%; padding: 11px; border: none; border-radius: 11px;
+    font-size: 13.5px; font-weight: 900; cursor: pointer;
+    background: linear-gradient(90deg, #ff7eb6, #ff9ebb); color: #2b0f22;
+  }
+  .menu-card.done .bake-btn { background: var(--mint); color: #0a291c; }
+  .menu-card.locked .bake-btn { background: #3f2645; color: #8c6d8a; cursor: not-allowed; }
+
+  /* Upgrade & Staff List */
+  .shop-item {
+    background: var(--card); border: 1.5px solid var(--border);
+    border-radius: 14px; padding: 12px 13px; margin-bottom: 9px;
+    display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  }
+  .shop-item.hired { border-color: var(--mint); background: #26363d; }
+  .shop-left { display: flex; align-items: center; gap: 11px; flex: 1; }
+  .shop-icon {
+    width: 46px; height: 46px; border-radius: 12px;
+    background: #221326; border: 1.5px solid #623c6b;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 23px; flex-shrink: 0;
+  }
+  .shop-title { font-size: 14px; font-weight: 800; color: #fff; }
+  .shop-desc { font-size: 11.5px; color: var(--muted); margin-top: 2px; line-height: 1.38; }
+  .btn {
+    border: none; border-radius: 10px; padding: 9px 11px;
+    font-weight: 900; font-size: 12px; cursor: pointer; flex-shrink: 0;
+  }
+  .btn-buy { background: var(--gold); color: #2b1500; }
+  .btn-hired { background: var(--mint); color: #0a291c; }
+  .btn-disabled { background: #422748; color: #8c6d8a; cursor: not-allowed; }
+
+  /* Dictionary */
+  .filter-bar { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px; }
+  .f-pill {
+    background: #38203d; border: 1px solid #623c6b; color: #e6cce3;
+    padding: 6px 11px; border-radius: 99px; font-size: 12px; font-weight: 700;
+    white-space: nowrap; cursor: pointer;
+  }
+  .f-pill.active { background: var(--pink); color: #2b1024; border-color: var(--pink); }
+  .hz-row {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 6px; border-bottom: 1px solid #472b4f;
+  }
+  .hz-row:last-child { border-bottom: none; }
+  .hz-big-char {
+    width: 46px; height: 46px; border-radius: 11px;
+    background: #211226; border: 1.5px solid #6b3f75;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; font-weight: 900; color: var(--gold);
+    font-family: 'Batang', 'Noto Serif KR', serif; flex-shrink: 0; cursor: pointer;
+  }
+  .spk-mini {
+    background: #46294d; border: none; color: #fff;
+    width: 34px; height: 34px; border-radius: 9px; font-size: 15px; cursor: pointer; flex-shrink: 0;
+  }
+
+  /* Bottom Nav */
+  .nav {
+    position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
+    width: 100%; max-width: 480px;
+    background: #221326; border-top: 2px solid var(--border);
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+    z-index: 30;
+  }
+  .nav-btn {
+    background: none; border: none; color: var(--muted);
+    display: flex; flex-direction: column; align-items: center; gap: 3px;
+    padding: 6px 4px; font-size: 11px; font-weight: 800; cursor: pointer; border-radius: 10px;
+  }
+  .nav-btn span.ico { font-size: 19px; }
+  .nav-btn.active { color: var(--pink); background: rgba(255, 126, 182, 0.14); }
+
+  /* Fullscreen Overlay */
+  .overlay {
+    position: fixed; inset: 0;
+    background: linear-gradient(180deg, #211226 0%, #331d38 100%);
+    z-index: 50; display: none; justify-content: center;
+  }
+  .overlay.show { display: flex; }
+  .mission-wrap {
+    width: 100%; max-width: 480px; height: 100%;
+    padding: 13px 15px; display: flex; flex-direction: column; overflow-y: auto;
+  }
+  .m-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .abort-btn {
+    background: #46294d; color: #f3d9e8; border: none;
+    padding: 7px 12px; border-radius: 8px; font-weight: 800; font-size: 12px; cursor: pointer;
+  }
+  .hud-tag {
+    background: rgba(255, 126, 182, 0.2); color: var(--pink);
+    padding: 5px 11px; border-radius: 99px; font-size: 12px; font-weight: 800;
+  }
+
+  /* Touch Writing Stage */
+  .write-card {
+    background: var(--card); border: 2px solid #6b3f75;
+    border-radius: 18px; padding: 14px; text-align: center; margin-bottom: 8px;
+  }
+  .tier-badge {
+    display: inline-block; padding: 3px 11px; border-radius: 99px;
+    font-size: 11.5px; font-weight: 900; margin-bottom: 6px;
+    background: rgba(255, 209, 102, 0.2); color: var(--gold); border: 1px solid var(--gold);
+  }
+  .tier-badge.t3 { background: rgba(255, 107, 107, 0.22); color: var(--red); border-color: var(--red); }
+  .write-info { display: flex; justify-content: center; align-items: center; gap: 12px; margin-bottom: 6px; }
+  .write-hun { font-size: 22px; font-weight: 900; color: #fff; }
+  .write-ex { font-size: 12px; color: #f5dfeb; margin-bottom: 8px; }
+  .canvas-box {
+    width: 260px; height: 260px; margin: 0 auto 10px;
+    position: relative; border-radius: 16px; overflow: hidden;
+    border: 2.5px solid #ff7eb6; background: #1c0f21;
+    touch-action: none;
+  }
+  canvas { display: block; touch-action: none; }
+  .write-controls { display: flex; justify-content: center; gap: 7px; flex-wrap: wrap; }
+  .ctrl-btn {
+    background: #46294d; border: 1px solid #6b3f75; color: #f5dfeb;
+    border-radius: 10px; padding: 8px 11px; font-size: 12px; font-weight: 800; cursor: pointer;
+  }
+  .ctrl-btn.hint-btn {
+    background: rgba(255, 209, 102, 0.2); border-color: var(--gold); color: var(--gold);
+  }
+
+  /* Quiz Card */
+  .quiz-card {
+    background: var(--card); border: 1.5px solid #6b3f75;
+    border-radius: 18px; padding: 20px 15px;
+    text-align: center; margin-bottom: 12px;
+  }
+  .quiz-hanja {
+    font-size: 64px; font-weight: 900; color: var(--gold);
+    font-family: 'Batang', 'Noto Serif KR', serif; line-height: 1.15; margin: 6px 0;
+  }
+  .quiz-prompt { font-size: 19px; font-weight: 800; color: #fff; line-height: 1.45; margin: 8px 0; }
+  .blank-slot {
+    display: inline-block; min-width: 44px; padding: 1px 8px;
+    border-bottom: 2.5px solid var(--gold); color: var(--gold);
+    background: rgba(255, 209, 102, 0.16); border-radius: 5px;
+    font-family: 'Batang', 'Noto Serif KR', serif;
+  }
+  .options { display: grid; grid-template-columns: 1fr; gap: 9px; }
+  .opt-btn {
+    background: var(--card2); border: 2px solid #6b3f75;
+    color: #fff; font-size: 17px; font-weight: 800;
+    padding: 14px; border-radius: 13px; cursor: pointer;
+  }
+  .opt-btn.hanja-opt { font-size: 24px; font-family: 'Batang', 'Noto Serif KR', serif; }
+  .opt-btn.correct { background: #184d3b; border-color: var(--mint); }
+  .opt-btn.wrong { background: #5c1f2c; border-color: var(--red); }
+
+  .primary-btn {
+    width: 100%; padding: 15px; border: none; border-radius: 14px;
+    background: var(--mint); color: #0a291c;
+    font-size: 16px; font-weight: 900; cursor: pointer; margin-top: auto;
+  }
+  .fb-bar { text-align: center; min-height: 22px; font-size: 13px; font-weight: 800; margin-top: 6px; }
+
+  /* Admin & Modals */
+  .chip-wrap { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .w-chip {
+    background: #46294d; border: 1.5px solid #754680; color: #fff;
+    padding: 5px 9px; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer;
+  }
+  .w-chip.excluded { background: #221326; border-color: #422748; color: #8c6d8a; text-decoration: line-through; }
+  .caller-shield {
+    background: #1f1124; border: 1.5px dashed #754680;
+    border-radius: 14px; padding: 18px 14px; margin: 10px 0 14px; text-align: center;
+  }
+  .grade-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 9px 6px; border-bottom: 1px solid #4d2e54;
+  }
+  .grade-toggle { border: none; border-radius: 9px; padding: 7px 12px; font-weight: 900; font-size: 12px; cursor: pointer; }
+  .grade-toggle.ok { background: rgba(92, 225, 166, 0.2); color: var(--mint); border: 1.5px solid var(--mint); }
+  .grade-toggle.ng { background: rgba(255, 107, 107, 0.25); color: var(--red); border: 1.5px solid var(--red); }
+
+  .modal-bg {
+    position: fixed; inset: 0; background: rgba(24, 12, 28, 0.88);
+    z-index: 80; display: none; align-items: center; justify-content: center; padding: 18px;
+  }
+  .modal-bg.show { display: flex; }
+  .modal {
+    width: 100%; max-width: 380px; background: #331e38; border: 2.5px solid var(--pink);
+    border-radius: 20px; padding: 20px 18px; text-align: center;
+  }
+  .modal h2 { margin: 0 0 6px; font-size: 20px; color: var(--gold); }
+  .modal-sub { font-size: 13px; color: #f5dfeb; margin-bottom: 14px; line-height: 1.45; }
+  .receipt {
+    background: #1f1124; border-radius: 12px; padding: 11px 13px;
+    text-align: left; margin-bottom: 14px; font-size: 13px;
+  }
+  .receipt-row { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px dashed #593661; }
+  .receipt-row.neg span:last-child { color: var(--red); }
+  .receipt-row:last-child { border-bottom: none; font-weight: 900; color: var(--gold); font-size: 15px; padding-top: 7px; }
+  .compare-box {
+    display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px;
+    background: #1f1124; border-radius: 12px; padding: 12px; margin-bottom: 14px;
+  }
+  .cmp-col { background: #331e38; border-radius: 10px; padding: 10px 6px; }
+  .cmp-col.after { background: #243b42; border: 1.5px solid var(--mint); }
+  .cmp-col .ico { font-size: 26px; margin-bottom: 4px; }
+  .cmp-col strong { display: block; font-size: 12px; color: #fff; }
+  .cmp-col span { font-size: 11px; color: var(--muted); }
+  .cmp-col.after span { color: var(--mint); font-weight: 800; }
+  .modal-btn {
+    width: 100%; padding: 13px; border: none; border-radius: 12px;
+    background: var(--pink); color: #2b0f22; font-size: 15px; font-weight: 900; cursor: pointer;
+  }
+
+  .hint-svg-box {
+    width: 210px; height: 210px; margin: 0 auto 12px;
+    background: #1c0f21; border: 2px solid var(--gold); border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  @keyframes drawAnim {
+    from { stroke-dashoffset: 300; }
+    to { stroke-dashoffset: 0; }
+  }
+  .anim-stroke {
+    stroke-dasharray: 300;
+    stroke-dashoffset: 300;
+    animation: drawAnim 0.65s ease forwards;
+  }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <div class="header">
+    <div class="header-top">
+      <div class="cafe-badge" onclick="renameCafe()">
+        <span>🍰</span>
+        <span id="cafeName">스위트한자카페</span>
+      </div>
+      <div class="header-right">
+        <div class="money-box">💰 <span id="moneyText">0</span></div>
+        <button class="admin-gear" title="부모님 관리자 모드" onclick="openAdmin()">⚙️</button>
+      </div>
+    </div>
+    <div class="xp-row">
+      <span class="lv-pill" id="lvText">LV.1</span>
+      <span class="streak-pill" id="streakText">🔥 0일 출석</span>
+      <div class="xp-bar"><div class="xp-fill" id="xpFill"></div></div>
+      <span id="xpText">0/100</span>
+    </div>
+  </div>
+
+  <div class="main" id="mainView"></div>
+
+  <div class="nav">
+    <button class="nav-btn active" onclick="switchTab('cafe', this)"><span class="ico">🍰</span><span>카페경영</span></button>
+    <button class="nav-btn" onclick="switchTab('staff', this)"><span class="ico">🧚</span><span>직원채용</span></button>
+    <button class="nav-btn" onclick="switchTab('upgrade', this)"><span class="ico">🎀</span><span>인테리어</span></button>
+    <button class="nav-btn" onclick="switchTab('dict', this)"><span class="ico">📖</span><span>한자레시피</span></button>
+  </div>
+</div>
+
+<!-- 베이킹 & 터치 쓰기 오버레이 -->
+<div class="overlay" id="missionOverlay">
+  <div class="mission-wrap" id="missionWrap"></div>
+</div>
+
+<!-- 공통 팝업 모달 -->
+<div class="modal-bg" id="appModal">
+  <div class="modal" id="appModalContent"></div>
+</div>
+
+<script>
+// ================= 4개 동화 체인점 정의 =================
+const BRANCHES = [
+  { id: "b1", name: "1호점 · 딸기 티룸",     short: "1호점", reqCost: 0,     reqHanja: 0,  mult: 1.0, desc: "동화 마을 입구의 아늑한 본점 티룸" },
+  { id: "b2", name: "2호점 · 마카롱 가든",   short: "2호점", reqCost: 1200,  reqHanja: 20, mult: 1.5, desc: "꽃정원 테라스가 있는 파스텔 디저트 카페" },
+  { id: "b3", name: "3호점 · 별빛 베이커리", short: "3호점", reqCost: 4200,  reqHanja: 45, mult: 2.2, desc: "밤하늘 별빛 샹들리에가 빛나는 베이커리" },
+  { id: "b4", name: "4호점 · 로열 팰리스",   short: "4호점", reqCost: 10500, reqHanja: 75, mult: 3.2, desc: "동화 속 공주님들이 찾아오는 2층 궁전 카페" }
+];
+
+// ================= 20종 동화 디저트 메뉴 (메뉴당 5자 × 20 = 100자) =================
+const MENUS = [
+  // 1호점 (7급 복습 25자)
+  { id: "m1",  branch: "b1", name: "딸기 생크림 우유",   price: 220, pxType: "milk",    grade: "7급 복습" },
+  { id: "m2",  branch: "b1", name: "무지개 마카롱",      price: 260, pxType: "macaron", grade: "7급 복습" },
+  { id: "m3",  branch: "b1", name: "달콤 카라멜 푸딩",   price: 300, pxType: "pudding", grade: "7급 복습" },
+  { id: "m4",  branch: "b1", name: "체리 초코 케이크",   price: 350, pxType: "cake",    grade: "7급 복습" },
+  { id: "m5",  branch: "b1", name: "허니 버터 와플",     price: 410, pxType: "waffle",  grade: "7급 복습" },
+  // 2호점 (6급Ⅱ 핵심 25자)
+  { id: "m6",  branch: "b2", name: "블루베리 타르트",    price: 320, pxType: "tart",    grade: "6급Ⅱ" },
+  { id: "m7",  branch: "b2", name: "말차 크림 롤케이크", price: 360, pxType: "roll",    grade: "6급Ⅱ" },
+  { id: "m8",  branch: "b2", name: "복숭아 젤리 파르페", price: 410, pxType: "parfait", grade: "6급Ⅱ" },
+  { id: "m9",  branch: "b2", name: "바닐라 슈크림",      price: 460, pxType: "cream",   grade: "6급Ⅱ" },
+  { id: "m10", branch: "b2", name: "레몬 머랭 파이",     price: 520, pxType: "pie",     grade: "6급Ⅱ" },
+  // 3호점 (6급Ⅱ·6급 핵심 25자)
+  { id: "m11", branch: "b3", name: "망고 코코넛 빙수",   price: 400, pxType: "ice",     grade: "6급Ⅱ" },
+  { id: "m12", branch: "b3", name: "스트로베리 크로플",  price: 450, pxType: "waffle",  grade: "6급Ⅱ" },
+  { id: "m13", branch: "b3", name: "로즈 히비스커스 티", price: 510, pxType: "tea",     grade: "6급" },
+  { id: "m14", branch: "b3", name: "티라미수 큐브",      price: 570, pxType: "cake",    grade: "6급" },
+  { id: "m15", branch: "b3", name: "오렌지 쇼콜라 무스", price: 640, pxType: "pudding", grade: "6급" },
+  // 4호점 (6급 핵심 25자)
+  { id: "m16", branch: "b4", name: "피스타치오 에클레어",price: 500, pxType: "roll",    grade: "6급" },
+  { id: "m17", branch: "b4", name: "라즈베리 밀푀유",    price: 560, pxType: "pie",     grade: "6급" },
+  { id: "m18", branch: "b4", name: "화이트 트러플 퐁듀", price: 630, pxType: "parfait", grade: "6급" },
+  { id: "m19", branch: "b4", name: "크라운 몽블랑",      price: 700, pxType: "tart",    grade: "6급" },
+  { id: "m20", branch: "b4", name: "애프터눈 티 세트",   price: 800, pxType: "tea",     grade: "6급" }
+];
+
+// ================= B안 100자 데이터베이스 (7급 복습 25자 + 6급Ⅱ·6급 핵심 75자) =================
+const HANJA_BANK = [
+  // m1 (딸기 생크림 우유 - 7급 복습)
+  { c: "歌", he: "노래 가", menu: "m1", ex: "가수, 애국가", q: "무대에서 노래를 부르는 사람: [ ? ]수", p: ["M18,20 L48,20", "M22,30 L22,42 L44,42 L44,30 L22,30", "M16,52 L48,52", "M22,62 L22,74 L44,74 L44,62 L22,62", "M44,20 L44,84 L38,78", "M62,16 L54,38", "M58,28 L82,28 L76,40", "M66,38 L52,82", "M64,54 L84,82"] },
+  { c: "樂", he: "즐거울 락/악", menu: "m1", ex: "음악, 오락", q: "아름다운 소리와 노래: 음[ ? ]", p: ["M50,14 L44,24", "M38,24 L38,52", "M38,24 L62,24 L62,52", "M38,38 L62,38", "M38,52 L62,52", "M26,22 L18,34 L28,38", "M28,32 L18,46 L30,46", "M74,22 L66,34 L76,38", "M76,32 L66,46 L78,46", "M16,62 L84,62", "M50,52 L50,86", "M44,62 L20,84", "M56,62 L80,84"] },
+  { c: "美", he: "아름다울 미", menu: "m1", ex: "미술, 미소", q: "예쁘고 아름답게 그리는 과목: [ ? ]술", p: ["M34,14 L42,24", "M66,14 L58,24", "M22,28 L78,28", "M26,40 L74,40", "M18,52 L82,52", "M50,28 L50,64", "M16,66 L84,66", "M48,66 L20,86", "M52,66 L82,86"] },
+  { c: "色", he: "빛 색", menu: "m1", ex: "색깔, 무지개색", q: "빨강·분홍·노랑 같은 빛깔: [ ? ]깔", p: ["M42,14 L24,36", "M38,22 L64,22 L54,36", "M26,38 L74,38 L74,60", "M50,38 L50,60", "M26,60 L74,60", "M26,38 L26,80 L82,80 L82,68"] },
+  { c: "花", he: "꽃 화", menu: "m1", ex: "화분, 꽃화", q: "예쁜 꽃을 심어 기르는 그릇: [ ? ]분", p: ["M18,26 L82,26", "M36,16 L36,36", "M64,16 L64,36", "M38,40 L20,62", "M30,52 L30,84", "M78,44 L54,60", "M54,40 L54,82 L82,82 L82,70"] },
+
+  // m2 (무지개 마카롱 - 7급 복습)
+  { c: "空", he: "빌 공", menu: "m2", ex: "공항, 공기", q: "하늘을 나는 비행기가 뜨는 곳: [ ? ]항", p: ["M50,14 L50,26", "M20,28 L20,42", "M20,28 L80,28 L76,42", "M40,34 L24,50", "M60,34 L76,48", "M28,56 L72,56", "M50,56 L50,82", "M20,82 L80,82"] },
+  { c: "雲", he: "구름 운", menu: "m2", ex: "백운, 구름", q: "하늘에 두둥실 떠 있는 흰 구름: 백[ ? ]", p: ["M24,18 L76,18", "M18,28 L18,42", "M18,28 L82,28 L80,42", "M50,18 L50,46", "M28,35 L40,35", "M28,42 L40,42", "M60,35 L72,35", "M60,42 L72,42", "M28,54 L72,54", "M18,66 L82,66", "M46,66 L28,82 L74,80", "M64,72 L78,84"] },
+  { c: "風", he: "바람 풍", menu: "m2", ex: "선풍기, 풍선", q: "시원한 바람을 보내는 기계: 선[ ? ]기", p: ["M24,20 L20,82", "M24,20 L76,20 L78,82 L86,76", "M62,28 L38,34", "M34,42 L34,58", "M34,42 L66,42 L66,58", "M34,58 L66,58", "M50,32 L50,74", "M30,78 L66,72", "M60,64 L70,80"] },
+  { c: "雨", he: "비 우", menu: "m2", ex: "우산, 소나기", q: "하늘에서 비가 내릴 때 쓰는 물건: [ ? ]산", p: ["M20,22 L80,22", "M20,38 L20,82", "M20,38 L80,38 L80,82 L72,76", "M50,22 L50,82", "M30,48 L40,56", "M30,64 L40,72", "M60,48 L70,56", "M60,64 L70,72"] },
+  { c: "雪", he: "눈 설", menu: "m2", ex: "백설기, 폭설", q: "하얀 눈처럼 찐 떡: 백[ ? ]기", p: ["M24,18 L76,18", "M18,28 L18,42", "M18,28 L82,28 L80,42", "M50,18 L50,46", "M28,35 L40,35", "M28,42 L40,42", "M60,35 L72,35", "M60,42 L72,42", "M26,56 L74,56 L74,82", "M28,69 L74,69", "M26,82 L74,82"] },
+
+  // m3 (달콤 카라멜 푸딩 - 7급 복습)
+  { c: "朝", he: "아침 조", menu: "m3", ex: "조식, 조선", q: "상쾌한 아침 식사: [ ? ]식", p: ["M18,26 L48,26", "M34,14 L34,36", "M20,36 L20,58", "M20,36 L46,36 L46,58", "M20,47 L46,47", "M20,58 L46,58", "M16,70 L50,70", "M34,58 L34,86", "M58,20 L58,62 L50,84", "M58,20 L80,20 L80,84 L72,78", "M58,40 L80,40", "M58,58 L80,58"] },
+  { c: "夕", he: "저녁 석", menu: "m3", ex: "석양, 추석", q: "해 질 녘의 붉은 노을: [ ? ]양", p: ["M48,16 L24,52", "M42,32 L72,32 L26,84", "M38,48 L54,60"] },
+  { c: "晝", he: "낮 주", menu: "m3", ex: "주간, 주야", q: "해가 떠 있는 환한 낮 시간: [ ? ]간", p: ["M26,20 L74,20 L74,38", "M18,29 L82,29", "M26,38 L74,38", "M50,14 L50,48", "M20,48 L80,48", "M32,56 L32,76", "M32,56 L68,56 L68,76", "M32,66 L68,66", "M32,76 L68,76", "M22,84 L78,84"] },
+  { c: "夜", he: "밤 야", menu: "m3", ex: "야경, 심야", q: "밤하늘 별과 함께 보는 풍경: [ ? ]경", p: ["M50,14 L50,24", "M18,26 L82,26", "M34,34 L18,60", "M28,48 L28,84", "M62,32 L46,54", "M58,40 L78,40 L44,82", "M52,50 L82,82", "M44,34 L52,42"] },
+  { c: "時", he: "때 시", menu: "m3", ex: "시간, 시계", q: "몇 시인지 알려주는 물건: [ ? ]계", p: ["M18,24 L18,76", "M18,24 L36,24 L36,76", "M18,50 L36,50", "M18,74 L36,74", "M46,28 L78,28", "M62,16 L62,42", "M42,42 L84,42", "M44,56 L82,56", "M70,44 L70,84 L62,78", "M50,64 L58,74"] },
+
+  // m4 (체리 초코 케이크 - 7급 복습)
+  { c: "春", he: "봄 춘", menu: "m4", ex: "춘천, 새봄", q: "따뜻한 봄바람이 부는 계절: [ ? ]분", p: ["M26,24 L74,24", "M28,36 L72,36", "M18,48 L82,48", "M50,14 L44,48 L18,70", "M54,48 L84,70", "M34,58 L34,84", "M34,58 L66,58 L66,84", "M34,71 L66,71", "M34,84 L66,84"] },
+  { c: "夏", he: "여름 하", menu: "m4", ex: "하계, 한여름", q: "시원한 아이스크림이 생각나는 계절: [ ? ]계", p: ["M20,20 L80,20", "M50,20 L46,28", "M32,28 L32,56", "M32,28 L68,28 L68,56", "M32,37 L68,37", "M32,46 L68,46", "M32,56 L68,56", "M44,58 L24,74", "M40,64 L68,64 L22,86", "M36,68 L80,86"] },
+  { c: "秋", he: "가을 추", menu: "m4", ex: "추석, 가을", q: "송편을 먹는 가을 명절: [ ? ]석", p: ["M42,18 L20,26", "M16,42 L46,42", "M32,22 L32,84", "M32,42 L16,72", "M32,48 L44,62", "M50,34 L56,48", "M82,32 L72,48", "M66,18 L64,58 L46,84", "M64,54 L84,84"] },
+  { c: "冬", he: "겨울 동", menu: "m4", ex: "동계, 겨울잠", q: "하얀 눈사람을 만드는 계절: [ ? ]계", p: ["M44,16 L24,44", "M38,26 L68,26 L22,62", "M34,34 L82,62", "M46,60 L56,68", "M42,74 L62,84"] },
+  { c: "年", he: "해 년", menu: "m4", ex: "새해, 학년", q: "매년 생일이 돌아오는 해: 학[ ? ]", p: ["M36,16 L20,42", "M30,28 L78,28", "M28,46 L74,46", "M32,46 L32,64", "M16,64 L84,64", "M54,28 L54,86"] },
+
+  // m5 (허니 버터 와플 -
