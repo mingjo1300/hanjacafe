@@ -545,4 +545,2013 @@ const HANJA_BANK = [
   { c: "冬", he: "겨울 동", menu: "m4", ex: "동계, 겨울잠", q: "하얀 눈사람을 만드는 계절: [ ? ]계", p: ["M44,16 L24,44", "M38,26 L68,26 L22,62", "M34,34 L82,62", "M46,60 L56,68", "M42,74 L62,84"] },
   { c: "年", he: "해 년", menu: "m4", ex: "새해, 학년", q: "매년 생일이 돌아오는 해: 학[ ? ]", p: ["M36,16 L20,42", "M30,28 L78,28", "M28,46 L74,46", "M32,46 L32,64", "M16,64 L84,64", "M54,28 L54,86"] },
 
-  // m5 (허니 버터 와플 -
+  // m5 (허니 버터 와플 - 7급 복습)
+  { c: "心", he: "마음 심", menu: "m5", ex: "중심, 정성심", q: "따뜻하고 착한 마음씨: 중[ ? ]", p: ["M22,52 L16,74", "M34,36 L34,78 L72,78 L72,66", "M48,28 L56,44", "M74,42 L84,60"] },
+  { c: "愛", he: "사랑 애", menu: "m5", ex: "애정, 사랑", q: "가족과 친구를 아끼고 사랑함: [ ? ]정", p: ["M64,14 L26,22", "M26,26 L32,34", "M46,24 L52,32", "M72,22 L64,34", "M18,38 L18,50", "M18,38 L82,38 L78,50", "M26,56 L32,64", "M40,46 L40,62 L66,62 L66,54", "M52,44 L58,52", "M72,46 L80,56", "M44,64 L24,78", "M40,70 L68,70 L22,86", "M36,74 L80,86"] },
+  { c: "友", he: "벗 우", menu: "m5", ex: "우정, 친구", q: "단짝 친구 사이의 정: [ ? ]정", p: ["M20,34 L80,34", "M48,16 L40,56 L18,84", "M38,48 L74,48 L30,84", "M42,56 L82,84"] },
+  { c: "笑", he: "웃음 소", menu: "m5", ex: "미소, 웃음", q: "방긋 웃는 예쁜 얼굴: 미[ ? ]", p: ["M30,14 L20,30", "M26,24 L46,24", "M34,24 L38,34", "M66,14 L56,30", "M62,24 L82,24", "M70,24 L74,34", "M64,36 L28,44", "M18,58 L82,58", "M50,42 L44,68 L20,86", "M52,58 L82,86"] },
+  { c: "聲", he: "소리 성", menu: "m5", ex: "목소리, 함성", q: "노래하고 말하는 맑은 소리: 음[ ? ]", p: ["M20,22 L48,22", "M34,14 L34,30", "M22,30 L46,30", "M20,38 L46,38 L46,48 L20,48", "M33,38 L33,48", "M20,48 L16,62", "M60,16 L54,32", "M58,20 L76,20 L76,30 L84,30", "M56,36 L76,36 L54,52", "M58,40 L82,52", "M26,60 L74,60", "M36,60 L36,80", "M36,68 L64,68", "M24,80 L66,76", "M64,60 L64,86"] },
+
+  // m6 (블루베리 타르트 - 6급Ⅱ 핵심)
+  { c: "家", he: "집 가", menu: "m6", ex: "가족, 가정", q: "사랑하는 엄마·아빠·내가 사는 곳: [ ? ]족", p: ["M50,14 L50,24", "M20,26 L20,38", "M20,26 L80,26 L76,38", "M28,40 L72,40", "M48,40 L24,54", "M44,48 L56,64 L52,86 L44,80", "M46,54 L22,68", "M50,62 L22,80", "M74,46 L56,58", "M54,58 L82,80"] },
+  { c: "族", he: "겨레 족", menu: "m6", ex: "가족, 민족", q: "한집에 모여 사는 식구: 가[ ? ]", p: ["M30,14 L30,26", "M16,28 L44,28", "M30,42 L44,42 L40,82 L32,76", "M30,28 L16,76", "M60,14 L50,34", "M56,26 L82,26", "M58,38 L48,54", "M54,48 L80,48", "M48,64 L84,64", "M66,36 L62,68 L46,84", "M64,64 L84,84"] },
+  { c: "親", he: "친할 친", menu: "m6", ex: "친구, 친절", q: "다정하고 친하게 지내는 사이: [ ? ]구", p: ["M32,14 L32,24", "M18,26 L46,26", "M24,30 L28,40", "M40,30 L36,40", "M16,42 L48,42", "M18,56 L46,56", "M32,42 L32,84", "M32,56 L18,76", "M34,62 L46,74", "M54,20 L54,64", "M54,20 L78,20 L78,64", "M54,35 L78,35", "M54,50 L78,50", "M54,64 L78,64", "M60,64 L46,84", "M68,64 L68,82 L84,82"] },
+  { c: "兄", he: "형 형", menu: "m6", ex: "형제, 사촌형", q: "손위 남자 형제: [ ? ]제", p: ["M30,20 L30,46", "M30,20 L70,20 L70,46", "M30,45 L70,45", "M42,46 L20,84", "M58,46 L58,82 L84,82"] },
+  { c: "弟", he: "아우 제", menu: "m6", ex: "형제, 제자", q: "형과 아우: 형[ ? ]", p: ["M34,14 L42,24", "M66,14 L58,24", "M24,28 L76,28 L76,42", "M24,42 L76,42", "M24,42 L22,58 L78,58 L74,80 L66,74", "M50,28 L50,86", "M50,58 L20,82"] },
+
+  // m7 (말차 크림 롤케이크 - 6급Ⅱ 핵심)
+  { c: "姉", he: "손윗누이 자", menu: "m7", ex: "자매, 누나", q: "언니와 여동생: [ ? ]매", p: ["M28,18 L20,58 L42,76", "M38,38 L16,78", "M14,44 L44,44", "M66,14 L66,26", "M48,28 L84,28", "M52,44 L52,72", "M52,44 L80,44 L80,72 L72,66", "M66,28 L66,86"] },
+  { c: "妹", he: "손아랫누이 매", menu: "m7", ex: "자매, 여동생", q: "다정한 언니와 여동생: 자[ ? ]", p: ["M28,18 L20,58 L42,76", "M38,38 L16,78", "M14,44 L44,44", "M50,32 L80,32", "M46,50 L84,50", "M65,16 L65,86", "M65,50 L46,78", "M65,50 L84,78"] },
+  { c: "祖", he: "할아비 조", menu: "m7", ex: "조부모, 조상", q: "할아버지와 할머니: [ ? ]부모님", p: ["M28,16 L34,26", "M16,36 L42,36 L20,64", "M32,48 L32,84", "M34,52 L44,62", "M52,20 L52,80", "M52,20 L78,20 L78,80", "M52,40 L78,40", "M52,60 L78,60", "M44,80 L86,80"] },
+  { c: "孫", he: "손자 손", menu: "m7", ex: "자손, 손녀", q: "할머니의 귀여운 손녀와 손자: 자[ ? ]", p: ["M18,22 L42,22 L30,42", "M30,42 L30,84 L22,78", "M14,56 L44,48", "M76,16 L50,24", "M62,24 L50,42 L66,44", "M74,32 L48,56 L78,54", "M64,56 L64,86 L56,80", "M52,66 L44,80", "M74,66 L84,80"] },
+  { c: "童", he: "아이 동", menu: "m7", ex: "동화, 어린이", q: "아기자기한 동화 이야기: [ ? ]화", p: ["M50,12 L50,22", "M24,22 L76,22", "M34,24 L40,34", "M66,24 L60,34", "M16,36 L84,36", "M26,44 L26,64", "M26,44 L74,44 L74,64", "M26,54 L74,54", "M26,64 L74,64", "M24,74 L76,74", "M50,36 L50,84", "M18,84 L82,84"] },
+
+  // m8 (복숭아 젤리 파르페 - 6급Ⅱ 핵심)
+  { c: "食", he: "밥 식", menu: "m8", ex: "식사, 간식", q: "맛있는 디저트 간식: 간[ ? ]", p: ["M50,14 L18,40", "M50,14 L82,40", "M50,28 L50,38", "M32,40 L68,40 L68,62", "M32,51 L68,51", "M32,62 L68,62", "M32,40 L32,84 L54,74", "M72,64 L58,72", "M48,64 L82,84"] },
+  { c: "飮", he: "마실 음", menu: "m8", ex: "음료수, 시음", q: "달콤한 딸기 우유 음료수: [ ? ]료수", p: ["M34,14 L14,38", "M34,14 L50,32", "M34,26 L34,34", "M22,36 L44,36 L44,56", "M22,46 L44,46", "M22,56 L44,56", "M22,36 L22,82 L44,72", "M62,16 L54,42", "M58,32 L82,32 L76,46", "M66,42 L52,84", "M64,56 L84,84"] },
+  { c: "茶", he: "차 다", menu: "m8", ex: "홍차, 다과", q: "향기로운 꽃차와 홍차: 홍[ ? ]", p: ["M18,24 L82,24", "M36,14 L36,32", "M64,14 L64,32", "M50,32 L18,56", "M50,32 L82,56", "M26,58 L74,58", "M50,44 L50,84", "M36,68 L22,82", "M64,68 L78,82"] },
+  { c: "菓", he: "실과 과", menu: "m8", ex: "과자, 다과", q: "바삭하고 달콤한 과자: [ ? ]자", p: ["M18,22 L82,22", "M36,14 L36,30", "M64,14 L64,30", "M26,34 L26,56", "M26,34 L74,34 L74,56", "M26,45 L74,45", "M26,56 L74,56", "M20,66 L80,66", "M50,34 L50,86", "M50,66 L22,84", "M50,66 L78,84"] },
+  { c: "味", he: "맛 미", menu: "m8", ex: "미각, 맛집", q: "달콤하고 맛있는 음식의 맛: [ ? ]집", p: ["M18,30 L18,64", "M18,30 L34,30 L34,64", "M18,62 L34,62", "M44,32 L78,32", "M40,50 L84,50", "M62,16 L62,86", "M62,50 L42,78", "M62,50 L84,78"] },
+
+  // m9 (바닐라 슈크림 - 6급Ⅱ 핵심)
+  { c: "工", he: "장인 공", menu: "m9", ex: "공방, 공예", q: "예쁜 수제 디저트를 만드는 곳: [ ? ]방", p: ["M22,26 L78,26", "M50,26 L50,76", "M16,76 L84,76"] },
+  { c: "作", he: "지을 작", menu: "m9", ex: "작품, 제작", q: "정성껏 만든 디저트 작품: [ ? ]품", p: ["M34,16 L18,52", "M28,38 L28,84", "M56,16 L42,44", "M52,30 L84,30", "M60,30 L60,84", "M60,48 L80,48", "M60,66 L80,66"] },
+  { c: "品", he: "물건 품", menu: "m9", ex: "상품, 명품", q: "가게에 진열된 예쁜 물건: 상[ ? ]", p: ["M34,18 L34,42", "M34,18 L66,18 L66,42", "M34,42 L66,42", "M18,54 L18,80", "M18,54 L44,54 L44,80", "M18,80 L44,80", "M56,54 L56,80", "M56,54 L82,54 L82,80", "M56,80 L82,80"] },
+  { c: "料", he: "재료 료", menu: "m9", ex: "재료, 요리", q: "케이크를 만드는 신선한 재료: 재[ ? ]", p: ["M20,24 L28,36", "M46,22 L38,36", "M16,46 L48,46", "M33,16 L33,84", "M33,46 L16,74", "M35,54 L46,68", "M56,26 L66,36", "M56,44 L66,54", "M50,64 L84,56", "M74,16 L74,86"] },
+  { c: "理", he: "이치 리", menu: "m9", ex: "요리, 정리", q: "맛있는 음식을 만드는 일: 요[ ? ]", p: ["M18,24 L40,24", "M29,24 L29,74", "M18,48 L38,48", "M16,78 L42,68", "M48,20 L48,52", "M48,20 L80,20 L80,52", "M48,36 L80,36", "M48,52 L80,52", "M48,66 L80,66", "M64,20 L64,82", "M44,82 L84,82"] },
+
+  // m10 (레몬 머랭 파이 - 6급Ⅱ 핵심)
+  { c: "新", he: "새 신", menu: "m10", ex: "신메뉴, 신선", q: "새로 개발한 메뉴: [ ? ]메뉴", p: ["M32,14 L32,24", "M18,26 L46,26", "M24,30 L28,40", "M40,30 L36,40", "M16,42 L48,42", "M18,56 L46,56", "M32,42 L32,84", "M32,56 L18,76", "M34,62 L46,74", "M80,18 L56,26", "M56,26 L56,60 L48,82", "M56,44 L84,44", "M72,44 L72,86"] },
+  { c: "鮮", he: "싱싱할 선", menu: "m10", ex: "신선, 생선", q: "갓 따온 딸기처럼 싱싱함: 신[ ? ]", p: ["M30,14 L18,28", "M26,22 L42,22 L34,32", "M20,34 L20,58", "M20,34 L44,34 L44,58", "M32,34 L32,58", "M20,46 L44,46", "M20,58 L44,58", "M16,70 L20,82", "M26,68 L28,80", "M34,68 L36,78", "M42,66 L46,76", "M56,14 L62,24", "M78,14 L72,24", "M52,28 L82,28", "M54,44 L80,44", "M50,62 L84,62", "M67,28 L67,86"] },
+  { c: "溫", he: "따뜻할 온", menu: "m10", ex: "온도, 따뜻할 온", q: "오븐의 알맞은 온도: [ ? ]도", p: ["M20,20 L30,28", "M16,44 L28,52", "M18,82 L30,62", "M42,20 L42,48", "M42,20 L76,20 L76,48", "M42,34 L76,34", "M42,48 L76,48", "M38,58 L38,80", "M38,58 L80,58 L80,80", "M52,58 L52,80", "M66,58 L66,80", "M34,80 L84,80"] },
+  { c: "冷", he: "찰 랭", menu: "m10", ex: "냉장고, 냉차", q: "시원하게 보관하는 냉장고: [ ? ]장고", p: ["M20,24 L30,36", "M18,78 L32,54", "M60,14 L38,42", "M60,14 L84,42", "M54,36 L66,44", "M44,52 L76,52 L66,74 L58,68", "M52,64 L64,82"] },
+  { c: "淸", he: "맑을 청", menu: "m10", ex: "청소, 청량", q: "가게를 깨끗하게 치우는 일: [ ? ]소", p: ["M20,20 L30,28", "M16,44 L28,52", "M18,82 L30,62", "M42,22 L80,22", "M44,34 L78,34", "M61,14 L61,44", "M38,44 L84,44", "M46,54 L46,84", "M46,54 L76,54 L76,84 L68,78", "M46,64 L76,64", "M46,74 L76,74"] },
+
+  // m11 (망고 코코넛 빙수 - 6급Ⅱ 핵심)
+  { c: "市", he: "시장 시", menu: "m11", ex: "시장, 도시", q: "물건을 사고파는 시장: [ ? ]장", p: ["M50,14 L50,26", "M16,28 L84,28", "M26,44 L26,76", "M26,44 L74,44 L74,76 L66,70", "M50,28 L50,86"] },
+  { c: "場", he: "마당 장", menu: "m11", ex: "시장, 광장", q: "많은 사람들이 모이는 넓은 마당: 광[ ? ]", p: ["M16,40 L38,40", "M27,20 L27,74", "M16,78 L40,68", "M48,18 L48,40", "M48,18 L76,18 L76,40", "M48,29 L76,29", "M48,40 L76,40", "M42,48 L84,48", "M52,48 L42,64", "M48,58 L82,58 L76,84 L68,78", "M58,58 L46,76", "M68,58 L54,82"] },
+  { c: "店", he: "가게 점", menu: "m11", ex: "체인점, 상점", q: "우리가 운영하는 예쁜 디저트 가게: 상[ ? ]", p: ["M52,14 L52,24", "M24,26 L82,26", "M24,26 L20,82", "M56,30 L56,56", "M56,42 L80,42", "M38,56 L38,82", "M38,56 L76,56 L76,82", "M38,80 L76,80"] },
+  { c: "買", he: "살 매", menu: "m11", ex: "매수, 구매", q: "재료를 사 오는 일: 구[ ? ]", p: ["M22,16 L22,32", "M22,16 L78,16 L78,32", "M40,16 L40,32", "M60,16 L60,32", "M22,32 L78,32", "M30,40 L30,72", "M30,40 L70,40 L70,72", "M30,51 L70,51", "M30,61 L70,61", "M30,72 L70,72", "M40,74 L24,86", "M60,74 L76,86"] },
+  { c: "賣", he: "팔 매", menu: "m11", ex: "판매, 매출", q: "손님에게 디저트를 파는 일: 판[ ? ]", p: ["M26,18 L74,18", "M50,12 L50,26", "M30,26 L70,26", "M22,34 L22,46", "M22,34 L78,34 L78,46", "M40,34 L40,46", "M60,34 L60,46", "M22,46 L78,46", "M30,52 L30,76", "M30,52 L70,52 L70,76", "M30,64 L70,64", "M30,76 L70,76", "M40,78 L24,88", "M60,78 L76,88"] },
+
+  // m12 (스트로베리 크로플 - 6급Ⅱ 핵심)
+  { c: "計", he: "셈 계", menu: "m12", ex: "계산, 계획", q: "손님에게 금액을 계산해 드림: [ ? ]산", p: ["M28,16 L28,24", "M16,30 L42,30", "M20,42 L38,42", "M20,54 L38,54", "M20,66 L20,82", "M20,66 L38,66 L38,82", "M20,80 L38,80", "M48,44 L84,44", "M66,16 L66,86"] },
+  { c: "算", he: "셈 산", menu: "m12", ex: "계산, 산수", q: "숫자를 세고 계산하는 일: 계[ ? ]", p: ["M30,14 L20,28", "M26,22 L44,22", "M34,22 L38,30", "M66,14 L56,28", "M62,22 L80,22", "M70,22 L74,30", "M30,34 L30,60", "M30,34 L70,34 L70,60", "M30,43 L70,43", "M30,51 L70,51", "M30,60 L70,60", "M16,70 L84,70", "M38,62 L26,86", "M62,62 L62,86"] },
+  { c: "數", he: "셈 수", menu: "m12", ex: "수학, 숫자", q: "하나, 둘, 셋을 나타내는 글자: [ ? ]자", p: ["M22,20 L22,42", "M22,20 L46,20 L46,42", "M22,31 L46,31", "M22,42 L46,42", "M34,14 L34,50", "M22,48 L46,48", "M32,52 L22,72 L46,84", "M42,62 L20,84", "M16,66 L48,66", "M62,16 L52,42", "M58,30 L84,30", "M74,30 L52,84", "M58,46 L84,84"] },
+  { c: "價", he: "값 가", menu: "m12", ex: "가격, 정가", q: "물건에 매겨진 값: [ ? ]격", p: ["M30,16 L16,50", "M24,38 L24,84", "M38,20 L82,20", "M40,34 L40,52", "M40,34 L80,34 L80,52", "M52,20 L52,52", "M68,20 L68,52", "M40,52 L80,52", "M44,58 L44,78", "M44,58 L76,58 L76,78", "M44,68 L76,68", "M44,78 L76,78", "M52,80 L38,88", "M68,80 L82,88"] },
+  { c: "銀", he: "은 은", menu: "m12", ex: "은행, 은메달", q: "돈을 저금하는 곳: [ ? ]행", p: ["M30,16 L14,42", "M30,16 L46,34", "M22,38 L40,38", "M18,52 L44,52", "M30,38 L30,78", "M20,60 L24,70", "M40,58 L36,70", "M16,82 L44,74", "M52,20 L78,20 L78,48", "M52,34 L78,34", "M52,48 L78,48", "M52,20 L52,82 L68,72", "M82,54 L68,64", "M60,54 L84,82"] },
+
+  // m13 (로즈 히비스커스 티 - 6급 핵심)
+  { c: "禮", he: "예도 례", menu: "m13", ex: "예절, 인사예절", q: "어른께 공손히 인사하는 예절: [ ? ]절", p: ["M26,16 L32,26", "M14,36 L38,36 L18,64", "M28,48 L28,84", "M30,52 L40,62", "M46,18 L46,36", "M46,18 L80,18 L80,36", "M58,18 L58,36", "M68,18 L68,36", "M46,36 L80,36", "M48,44 L78,44", "M46,54 L46,72", "M46,54 L80,54 L80,72", "M46,72 L80,72", "M54,74 L58,82", "M72,74 L68,82", "M42,84 L84,84"] },
+  { c: "節", he: "마디 절", menu: "m13", ex: "계절, 예절", q: "봄·여름·가을·겨울의 계절: 계[ ? ]", p: ["M30,14 L20,28", "M26,22 L44,22", "M34,22 L38,30", "M66,14 L56,28", "M62,22 L80,22", "M70,22 L74,30", "M24,36 L48,36 L48,58", "M24,47 L48,47", "M24,58 L48,58", "M24,36 L24,82 L48,72", "M58,36 L80,36 L80,68 L72,62", "M58,36 L58,86"] },
+  { c: "敬", he: "공경 경", menu: "m13", ex: "존경, 공경", q: "부모님과 선생님을 공경함: 존[ ? ]", p: ["M16,24 L48,24", "M26,14 L26,32", "M38,14 L38,32", "M24,36 L16,52", "M22,44 L48,44 L44,82 L38,76", "M22,54 L22,70", "M22,54 L34,54 L34,70", "M22,70 L34,70", "M62,16 L52,42", "M58,30 L84,30", "M74,30 L52,84", "M58,46 L84,84"] },
+  { c: "信", he: "믿을 신", menu: "m13", ex: "신뢰, 자신감", q: "서로를 굳게 믿음: [ ? ]뢰", p: ["M32,16 L16,50", "M26,38 L26,84", "M60,14 L60,24", "M42,28 L82,28", "M48,40 L76,40", "M48,52 L76,52", "M46,64 L46,82", "M46,64 L78,64 L78,82", "M46,80 L78,80"] },
+  { c: "誠", he: "정성 성", menu: "m13", ex: "정성, 성실", q: "온 마음을 다하는 정성: 정[ ? ]", p: ["M26,16 L26,24", "M14,30 L38,30", "M18,42 L34,42", "M18,54 L34,54", "M18,66 L18,82", "M18,66 L34,66 L34,82", "M18,80 L34,80", "M46,32 L80,32", "M46,32 L42,78", "M46,50 L62,50 L60,72 L54,68", "M62,16 L76,78 L84,84", "M80,44 L64,78", "M72,18 L78,24"] },
+
+  // m14 (티라미수 큐브 - 6급 핵심)
+  { c: "習", he: "익힐 습", menu: "m14", ex: "학습, 연습", q: "배운 것을 반복해 익힘: 학[ ? ]", p: ["M22,16 L46,16 L46,44 L40,40", "M24,24 L34,30", "M22,38 L36,34", "M54,16 L78,16 L78,44 L72,40", "M56,24 L66,30", "M54,38 L68,34", "M50,44 L44,54", "M30,54 L30,84", "M30,54 L70,54 L70,84", "M30,69 L70,69", "M30,82 L70,82"] },
+  { c: "練", he: "익힐 련", menu: "m14", ex: "연습, 훈련", q: "잘하기 위해 거듭 연습함: 연[ ? ]", p: ["M28,16 L18,34 L30,38", "M34,26 L18,48 L36,48", "M32,42 L38,52", "M28,52 L28,84", "M20,60 L16,76", "M36,60 L40,74", "M46,24 L80,24", "M48,36 L48,58", "M48,36 L78,36 L78,58", "M48,47 L78,47", "M48,58 L78,58", "M63,14 L63,86", "M63,58 L44,80", "M63,58 L84,80"] },
+  { c: "努", he: "힘쓸 노", menu: "m14", ex: "노력, 분노", q: "목표를 이루려고 애쓰는 힘: [ ? ]력", p: ["M28,16 L20,42 L40,52", "M38,28 L18,54", "M14,34 L44,34", "M52,20 L78,20 L52,52", "M54,28 L82,52", "M24,62 L76,62 L70,84 L60,78", "M52,52 L44,72 L22,86"] },
+  { c: "功", he: "공 공", menu: "m14", ex: "성공, 공적", q: "노력해서 훌륭하게 이루어 냄: 성[ ? ]", p: ["M16,28 L42,28", "M29,28 L29,72", "M14,76 L44,68", "M48,34 L82,34 L76,82 L66,74", "M64,16 L58,58 L40,84"] },
+  { c: "成", he: "이룰 성", menu: "m14", ex: "성공, 완성", q: "케이크를 멋지게 완성함: 완[ ? ]", p: ["M26,30 L78,30", "M26,30 L22,80", "M26,50 L48,50 L44,76 L38,70", "M54,14 L74,78 L84,84", "M78,44 L46,82", "M66,16 L74,24"] },
+
+  // m15 (오렌지 쇼콜라 무스 - 6급 핵심)
+  { c: "畫", he: "그림 화", menu: "m15", ex: "동화, 만화", q: "예쁜 그림이 담긴 동화책: 동[ ? ]", p: ["M26,22 L74,22 L74,40", "M16,31 L84,31", "M26,40 L74,40", "M30,48 L30,72", "M30,48 L70,48 L70,72", "M50,14 L50,72", "M30,60 L70,60", "M30,72 L70,72", "M20,56 L20,82 L80,82 L80,56"] },
+  { c: "圖", he: "그림 도", menu: "m15", ex: "지도, 도서관", q: "길과 위치를 나타낸 지도: 지[ ? ]", p: ["M20,16 L20,84", "M20,16 L80,16 L80,84", "M34,26 L34,38", "M34,26 L66,26 L66,38", "M34,38 L66,38", "M50,42 L50,48", "M28,48 L72,48", "M32,56 L32,74", "M32,56 L68,56 L68,74", "M42,62 L58,62 L58,68 L42,68 Z", "M32,74 L68,74", "M20,82 L80,82"] },
+  { c: "寫", he: "베낄 사", menu: "m15", ex: "사진, 묘사", q: "카메라로 찰칵 찍은 사진: [ ? ]진", p: ["M50,12 L50,20", "M20,22 L20,34", "M20,22 L80,22 L76,34", "M34,28 L34,42 L68,42", "M48,28 L48,42", "M30,50 L70,50", "M28,58 L68,58", "M28,50 L24,68 L78,68 L72,84 L64,78", "M26,76 L30,84", "M38,74 L42,82", "M50,74 L54,82", "M60,72 L64,80"] },
+  { c: "眞", he: "참 진", menu: "m15", ex: "사진, 진심", q: "거짓이 없는 진실한 마음: [ ? ]심", p: ["M24,20 L76,20", "M50,12 L50,30", "M30,30 L30,66", "M30,30 L70,30 L70,66", "M30,42 L70,42", "M30,54 L70,54", "M30,66 L70,66", "M16,74 L84,74", "M40,76 L24,86", "M60,76 L76,86"] },
+  { c: "藝", he: "재주 예", menu: "m15", ex: "예술, 공예", q: "아름다운 음악과 미술 예술: [ ? ]술", p: ["M18,20 L82,20", "M36,12 L36,26", "M64,12 L64,26", "M20,34 L46,34", "M33,28 L33,44", "M16,44 L48,44", "M32,44 L22,56 L42,54", "M58,28 L56,52 L48,60", "M52,38 L76,38 L74,56 L82,58", "M58,44 L70,52", "M28,64 L72,64", "M20,74 L80,74", "M46,74 L30,86 L74,84"] },
+
+  // m16 (피스타치오 에클레어 - 6급 핵심)
+  { c: "旅", he: "나그네 려", menu: "m16", ex: "여행, 여권", q: "즐거운 마음으로 떠나는 여행: [ ? ]행", p: ["M30,14 L30,26", "M16,28 L44,28", "M30,42 L44,42 L40,82 L32,76", "M30,28 L16,76", "M60,14 L50,34", "M56,26 L82,26", "M74,34 L54,48", "M56,44 L56,82 L72,72", "M82,52 L66,64", "M62,56 L84,82"] },
+  { c: "行", he: "다닐 행", menu: "m16", ex: "여행, 은행", q: "즐거운 가족 여행: 여[ ? ]", p: ["M40,18 L20,38", "M42,38 L18,62", "M30,50 L30,84", "M52,24 L80,24", "M48,44 L84,44", "M68,44 L68,84 L58,78"] },
+  { c: "客", he: "손 객", menu: "m16", ex: "손님, 고객", q: "우리 카페를 찾아주신 고마운 손님: 고[ ? ]", p: ["M50,12 L50,22", "M20,24 L20,36", "M20,24 L80,24 L76,36", "M44,32 L26,50", "M40,40 L68,40 L20,66", "M36,46 L82,66", "M32,66 L32,84", "M32,66 L68,66 L68,84", "M32,82 L68,82"] },
+  { c: "迎", he: "맞을 영", menu: "m16", ex: "환영, 마중", q: "손님을 반갑게 맞이함: 환[ ? ]", p: ["M56,18 L40,26", "M40,26 L40,60 L56,52", "M62,24 L80,24 L80,54 L72,48", "M62,24 L62,72", "M20,22 L30,32", "M18,46 L30,46 L24,62 L32,74", "M16,80 L32,74 L86,84"] },
+  { c: "送", he: "보낼 송", menu: "m16", ex: "배웅, 전송", q: "맛있는 케이크를 배달해 보냄: 배[ ? ]", p: ["M46,16 L54,26", "M70,16 L62,26", "M40,32 L78,32", "M36,48 L82,48", "M58,32 L54,56 L38,70", "M60,54 L80,68", "M20,22 L30,32", "M18,46 L30,46 L24,62 L32,74", "M16,80 L32,74 L86,84"] },
+
+  // m17 (라즈베리 밀푀유 - 6급 핵심)
+  { c: "都", he: "도읍 도", menu: "m17", ex: "도시, 수도", q: "빌딩과 가게가 많은 큰 도시: [ ? ]시", p: ["M22,24 L48,24", "M36,14 L36,36", "M16,36 L54,36", "M50,20 L20,56", "M28,50 L28,78", "M28,50 L48,50 L48,78", "M28,64 L48,64", "M28,78 L48,78", "M60,22 L78,22 L68,42", "M68,42 L80,58 L68,66", "M60,22 L60,86"] },
+  { c: "京", he: "서울 경", menu: "m17", ex: "경부선, 상경", q: "나라의 수도 서울: 상[ ? ]", p: ["M50,12 L50,22", "M18,24 L82,24", "M30,32 L30,50", "M30,32 L70,32 L70,50", "M30,50 L70,50", "M50,50 L50,84 L42,78", "M34,60 L20,78", "M66,60 L80,78"] },
+  { c: "鄕", he: "시골 향", menu: "m17", ex: "고향, 향토", q: "태어나고 자란 정든 고향: 고[ ? ]", p: ["M26,18 L16,36 L28,40", "M28,32 L16,56 L30,54", "M50,16 L38,24", "M38,24 L38,48", "M38,36 L54,36", "M54,24 L54,48", "M38,48 L54,48", "M38,48 L38,76 L54,66", "M50,56 L58,72", "M64,20 L80,20 L70,40", "M70,40 L82,56 L70,64", "M64,20 L64,86"] },
+  { c: "村", he: "마을 촌", menu: "m17", ex: "민속촌, 농촌", q: "오순도순 모여 사는 마을: 민속[ ? ]", p: ["M16,36 L44,36", "M30,16 L30,86", "M30,36 L16,70", "M30,44 L44,62", "M48,36 L84,36", "M70,16 L70,86 L60,78", "M52,48 L62,60"] },
+  { c: "界", he: "지경 계", menu: "m17", ex: "세계, 경계", q: "온 지구촌 세상: 세[ ? ]", p: ["M26,16 L26,44", "M26,16 L74,16 L74,44", "M50,16 L50,44", "M26,30 L74,30", "M26,44 L74,44", "M46,44 L20,66", "M54,44 L82,66", "M40,56 L36,84", "M60,54 L60,86"] },
+
+  // m18 (화이트 트러플 퐁듀 - 6급 핵심)
+  { c: "社", he: "모일 사", menu: "m18", ex: "사회, 회사", q: "사람들이 함께 살아가는 사회: [ ? ]회", p: ["M28,16 L34,26", "M16,36 L42,36 L20,64", "M32,48 L32,84", "M34,52 L44,62", "M48,44 L80,44", "M64,18 L64,80", "M44,80 L84,80"] },
+  { c: "會", he: "모일 회", menu: "m18", ex: "사회, 회의", q: "여럿이 함께 모이는 모임: 사[ ? ]", p: ["M50,12 L18,38", "M50,12 L82,38", "M34,32 L66,32", "M26,42 L26,58", "M26,42 L74,42 L74,58", "M50,42 L50,58", "M36,46 L42,54", "M64,46 L58,54", "M26,58 L74,58", "M32,66 L32,84", "M32,66 L68,66 L68,84", "M32,75 L68,75", "M32,84 L68,84"] },
+  { c: "團", he: "둥글 단", menu: "m18", ex: "단체, 합창단", q: "여럿이 뭉친 단체: [ ? ]체", p: ["M20,16 L20,84", "M20,16 L80,16 L80,84", "M30,30 L70,30", "M56,22 L56,68 L48,62", "M54,36 L32,60", "M30,44 L70,44", "M38,48 L46,58", "M20,82 L80,82"] },
+  { c: "體", he: "몸 체", menu: "m18", ex: "체육, 단체", q: "건강하게 몸을 움직이는 체육: [ ? ]육", p: ["M20,18 L20,44", "M20,18 L40,18 L40,44", "M30,28 L30,44", "M30,28 L40,28", "M16,44 L44,44", "M20,52 L20,84", "M20,52 L38,52 L38,84 L32,78", "M20,62 L38,62", "M20,72 L38,72", "M50,16 L50,36", "M50,16 L78,16 L78,36", "M60,16 L60,36", "M68,16 L68,36", "M50,26 L78,26", "M50,36 L78,36", "M48,44 L80,44", "M52,52 L52,66", "M52,52 L76,52 L76,66", "M52,66 L76,66", "M56,68 L60,78", "M72,68 L68,78", "M46,82 L84,82"] },
+  { c: "協", he: "화합할 협", menu: "m18", ex: "협력, 협동", q: "서로 힘을 합쳐 도와줌: [ ? ]력", p: ["M16,38 L42,38", "M29,16 L29,84", "M46,24 L80,24 L74,46 L68,42", "M64,14 L58,38 L44,48", "M44,60 L60,60 L56,82 L50,76", "M52,50 L48,72 L40,84", "M66,60 L82,60 L78,82 L72,76", "M74,50 L70,72 L62,84"] },
+
+  // m19 (크라운 몽블랑 - 6급 핵심)
+  { c: "王", he: "임금 왕", menu: "m19", ex: "왕관, 여왕", q: "동화 속 나라의 임금님과 왕관: [ ? ]관", p: ["M22,22 L78,22", "M26,50 L74,50", "M50,22 L50,80", "M16,80 L84,80"] },
+  { c: "皇", he: "임금 황", menu: "m19", ex: "황제, 황실", q: "빛나는 왕실과 황실: [ ? ]실", p: ["M50,12 L44,22", "M28,22 L28,48", "M28,22 L72,22 L72,48", "M28,35 L72,35", "M28,48 L72,48", "M24,58 L76,58", "M28,70 L72,70", "M50,58 L50,84", "M18,84 L82,84"] },
+  { c: "宮", he: "집 궁", menu: "m19", ex: "궁전, 왕궁", q: "공주님이 사는 아름다운 궁전: [ ? ]전", p: ["M50,12 L50,22", "M20,24 L20,36", "M20,24 L80,24 L76,36", "M32,38 L32,54", "M32,38 L68,38 L68,54", "M32,54 L68,54", "M50,54 L46,62", "M28,62 L28,82", "M28,62 L72,62 L72,82", "M28,82 L72,82"] },
+  { c: "城", he: "재 성", menu: "m19", ex: "성벽, 백설공주성", q: "높은 탑이 있는 동화 속 성: 왕[ ? ]", p: ["M16,40 L38,40", "M27,20 L27,74", "M16,78 L40,68", "M46,32 L80,32", "M46,32 L42,78", "M46,50 L62,50 L60,72 L54,68", "M62,16 L76,78 L84,84", "M80,44 L64,78", "M72,18 L78,24"] },
+  { c: "寶", he: "보배 보", menu: "m19", ex: "보물, 보석", q: "반짝반짝 빛나는 귀한 보물: [ ? ]물", p: ["M50,12 L50,20", "M20,22 L20,34", "M20,22 L80,22 L76,34", "M24,36 L46,36", "M35,36 L35,54", "M26,45 L44,45", "M24,56 L46,52", "M54,34 L54,54", "M54,34 L76,34 L76,54", "M54,44 L76,44", "M54,54 L76,54", "M30,60 L30,78", "M30,60 L70,60 L70,78", "M30,69 L70,69", "M30,78 L70,78", "M40,80 L24,88", "M60,80 L76,88"] },
+
+  // m20 (애프터눈 티 세트 - 6급 핵심)
+  { c: "幸", he: "다행 행", menu: "m20", ex: "행복, 행운", q: "마음이 따뜻하고 기쁜 행복: [ ? ]복", p: ["M24,24 L76,24", "M50,14 L50,36", "M16,36 L84,36", "M34,38 L40,48", "M66,38 L60,48", "M22,50 L78,50", "M26,64 L74,64", "M50,50 L50,86"] },
+  { c: "福", he: "복 복", menu: "m20", ex: "행복, 축복", q: "좋은 일이 가득 찾아오는 행복: 행[ ? ]", p: ["M26,16 L32,26", "M14,36 L38,36 L18,64", "M28,48 L28,84", "M30,52 L40,62", "M46,20 L80,20", "M48,30 L48,44", "M48,30 L78,30 L78,44", "M48,44 L78,44", "M46,54 L46,82", "M46,54 L80,54 L80,82", "M63,54 L63,82", "M46,68 L80,68", "M46,82 L80,82"] },
+  { c: "希", he: "바랄 희", menu: "m20", ex: "희망, 희귀", q: "밝은 미래를 바라는 희망: [ ? ]망", p: ["M64,14 L32,32", "M34,18 L68,32", "M46,34 L20,56", "M22,46 L80,46", "M32,58 L32,80", "M32,58 L72,58 L72,80 L64,74", "M52,46 L52,86"] },
+  { c: "望", he: "바랄 망", menu: "m20", ex: "희망, 소망", q: "간절히 바라는 소원: 희[ ? ]", p: ["M28,14 L28,22", "M16,24 L44,24", "M20,24 L20,44 L44,42", "M54,18 L54,40 L48,50", "M54,18 L78,18 L78,50 L70,44", "M54,28 L78,28", "M54,38 L78,38", "M24,58 L76,58", "M28,70 L72,70", "M50,58 L50,84", "M18,84 L82,84"] },
+  { c: "夢", he: "꿈 몽", menu: "m20", ex: "꿈 몽, 몽상", q: "동화처럼 아름다운 꿈: [ ? ]상", p: ["M18,18 L82,18", "M36,12 L36,24", "M64,12 L64,24", "M24,28 L24,40", "M24,28 L76,28 L76,40", "M42,28 L42,40", "M58,28 L58,40", "M24,40 L76,40", "M20,46 L20,56", "M20,46 L80,46 L76,56", "M48,54 L26,70", "M42,62 L70,62 L28,86", "M38,70 L54,78"] }
+];
+
+// ================= 4가지 카페 경영 업그레이드 =================
+const CAFE_UPGRADES = [
+  {
+    key: "tech", name: "제빵 & 바리스타 기술", ico: "🍰",
+    items: [
+      { name: "손반죽 거품기",       ico: "🥄", cost: 0,    val: 0,   note: "문제당 팁 +$0" },
+      { name: "전동 핸드 휘핑기",    ico: "🧁", cost: 260,  val: 18,  note: "문제당 팁 +$18" },
+      { name: "에스프레소 머신",     ico: "☕", cost: 680,  val: 38,  note: "문제당 팁 +$38" },
+      { name: "수제 쇼콜라 공방",    ico: "🍫", cost: 1500, val: 65,  note: "문제당 팁 +$65" },
+      { name: "마법의 스팀 오븐",    ico: "🔥", cost: 3100, val: 100, note: "문제당 팁 +$100" },
+      { name: "황금 파티시에 비법서",ico: "📖", cost: 6000, val: 150, note: "문제당 팁 +$150" }
+    ]
+  },
+  {
+    key: "interior", name: "가게 인테리어 & 홀", ico: "🎀",
+    items: [
+      { name: "작은 나무 테이블",       ico: "🪑", cost: 0,    val: 1.0, note: "메뉴 판매가 x1.0 · 2테이블" },
+      { name: "파스텔 쿠션 소파",       ico: "🛋️", cost: 380,  val: 1.2, note: "메뉴 판매가 x1.2 · 3테이블" },
+      { name: "핑크 장미 꽃벽지",       ico: "🌸", cost: 1100, val: 1.45,note: "메뉴 판매가 x1.45 · 꽃벽 장식" },
+      { name: "크리스탈 샹들리에",     ico: "✨", cost: 2600, val: 1.8, note: "메뉴 판매가 x1.8 · 샹들리에" },
+      { name: "동화 정원 테라스",       ico: "🌷", cost: 5200, val: 2.3, note: "메뉴 판매가 x2.3 · 4테이블" },
+      { name: "로열 디저트 팰리스",     ico: "👑", cost: 9500, val: 3.0, note: "메뉴 판매가 x3.0 · 최고급 홀" }
+    ]
+  },
+  {
+    key: "service", name: "동화 테이블웨어 & 포장", ico: "🎁",
+    items: [
+      { name: "기본 종이 접시",       ico: "🍽️", cost: 0,    val: 0,  note: "완주 보너스 +0%" },
+      { name: "리본 케이크 상자",     ico: "🎀", cost: 320,  val: 15, note: "완주 보너스 +15%" },
+      { name: "꽃무늬 도자기 찻잔",   ico: "🫖", cost: 950,  val: 35, note: "완주 보너스 +35%" },
+      { name: "3단 애프터눈 트레이", ico: "🎂", cost: 2400, val: 60, note: "완주 보너스 +60%" },
+      { name: "왕실 보석 디저트 박스",ico: "💎", cost: 5400, val: 95, note: "완주 보너스 +95%" }
+    ]
+  }
+];
+
+// ================= 동화 직원 채용 =================
+const STAFF_LIST = [
+  { id: "s1", name: "견습 파티시에 릴리",   role: "오븐 제빵 담당",   cost: 300,  bonus: 35,  shield: 0, hair: "#ffd166", dress: "#ff7eb6", desc: "영업마다 제빵 보너스 +$35" },
+  { id: "s2", name: "바리스타 요정 루나",   role: "티 & 음료 담당",   cost: 950,  bonus: 70,  shield: 1, hair: "#a2d2ff", dress: "#80ed99", desc: "오답 실드 1회 · 보너스 +$70" },
+  { id: "s3", name: "홀서빙 메이드 벨라",   role: "홀 & 손님 응대",   cost: 2400, bonus: 120, shield: 2, hair: "#cdb4db", dress: "#ffafcc", desc: "오답 실드 2회 · 보너스 +$120" },
+  { id: "s4", name: "총괄 매니저 왕자 레온",role: "체인점 총괄 관리", cost: 5500, bonus: 210, shield: 3, hair: "#4a3531", dress: "#64dfdf", desc: "오답 실드 3회 · 보너스 +$210" }
+];
+
+const DEFAULT_STATE = {
+  cafeName: "스위트한자카페",
+  money: 220,
+  level: 1,
+  xp: 0,
+  menuProgress: { m1: 0 }, // 0..3: 베이킹 공정, 4: 출시 완료
+  unlockedBranches: ["b1"],
+  selectedBranch: "b1",
+  upgrades: { tech: 1, interior: 1, service: 1 },
+  hiredStaff: [],
+  masteredHanja: [],
+  excludedHanja: [],
+  activeEvent: null,        // null | "vip_cake" | "critic"
+  runsSinceEvent: 0,
+  vipTickets: 0,
+  lastPlayDate: null,
+  streakDays: 0
+};
+
+let state = loadState();
+let currentTab = "cafe";
+let visualTab = "hall"; // hall | showcase | map
+let dictFilter = "all";
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem("hanja_sweet_cafe_v1");
+    if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    const p = JSON.parse(raw);
+    return {
+      ...JSON.parse(JSON.stringify(DEFAULT_STATE)),
+      ...p,
+      menuProgress: p.menuProgress || { m1: 0 },
+      unlockedBranches: p.unlockedBranches || ["b1"],
+      upgrades: { ...DEFAULT_STATE.upgrades, ...(p.upgrades || {}) },
+      hiredStaff: p.hiredStaff || [],
+      masteredHanja: p.masteredHanja || [],
+      excludedHanja: p.excludedHanja || []
+    };
+  } catch (e) {
+    return JSON.parse(JSON.stringify(DEFAULT_STATE));
+  }
+}
+function saveState() {
+  try { localStorage.setItem("hanja_sweet_cafe_v1", JSON.stringify(state)); } catch (e) {}
+}
+
+function getTodayStr() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+function getYesterdayStr() {
+  const d = new Date(Date.now() - 86400000);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+function getCompletedMenus() { return MENUS.filter(m => (state.menuProgress[m.id] || 0) >= 4); }
+function isMenuUnlocked(menuObj) {
+  if (!state.unlockedBranches.includes(menuObj.branch)) return false;
+  const bMenus = MENUS.filter(m => m.branch === menuObj.branch);
+  const idx = bMenus.findIndex(m => m.id === menuObj.id);
+  if (idx === 0) return true;
+  return (state.menuProgress[bMenus[idx - 1].id] || 0) >= 4;
+}
+function getMenuHanja(menuId) { return HANJA_BANK.filter(h => h.menu === menuId); }
+function getUpgradeItem(key) {
+  const u = CAFE_UPGRADES.find(x => x.key === key);
+  const lv = state.upgrades[key] || 1;
+  return u.items[Math.min(lv - 1, u.items.length - 1)];
+}
+function getBranchMult() {
+  const maxLv = state.unlockedBranches.length;
+  return BRANCHES[Math.min(maxLv - 1, BRANCHES.length - 1)].mult;
+}
+function getStaffStats() {
+  let bonus = 0, shield = 0;
+  state.hiredStaff.forEach(sid => {
+    const st = STAFF_LIST.find(x => x.id === sid);
+    if (st) { bonus += st.bonus; shield = Math.max(shield, st.shield); }
+  });
+  return { bonus, shield };
+}
+function xpNeeded(lv) { return 100 + (lv - 1) * 55; }
+
+// Web Audio & Korean TTS
+let audioCtx = null;
+function playTone(type) {
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    const now = audioCtx.currentTime;
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.connect(gain); gain.connect(audioCtx.destination);
+    if (type === "ok" || type === "stroke" || type === "goldStroke") {
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(type === "goldStroke" ? 784 : type === "stroke" ? 620 : 523.25, now);
+      if (type === "ok") {
+        osc.frequency.setValueAtTime(659.25, now + 0.08);
+        osc.frequency.setValueAtTime(783.99, now + 0.16);
+      }
+      gain.gain.setValueAtTime(0.14, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+      osc.start(now); osc.stop(now + 0.26);
+    } else if (type === "wrong") {
+      osc.type = "sawtooth";
+      osc.frequency.setValueAtTime(190, now);
+      osc.frequency.linearRampToValueAtTime(130, now + 0.22);
+      gain.gain.setValueAtTime(0.13, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+      osc.start(now); osc.stop(now + 0.25);
+    } else if (type === "win") {
+      osc.type = "sine";
+      [523, 659, 784, 1046].forEach((f, i) => osc.frequency.setValueAtTime(f, now + i * 0.09));
+      gain.gain.setValueAtTime(0.18, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
+      osc.start(now); osc.stop(now + 0.46);
+    }
+  } catch (e) {}
+}
+
+function speakKo(text, rate = 0.92) {
+  try {
+    if (!("speechSynthesis" in window)) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "ko-KR";
+    u.rate = rate;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+
+function showModal(html) {
+  document.getElementById("appModalContent").innerHTML = html;
+  document.getElementById("appModal").classList.add("show");
+}
+function closeModal() {
+  document.getElementById("appModal").classList.remove("show");
+}
+
+function showCompareModal(title, beforeObj, afterObj, msg) {
+  playTone("win");
+  showModal(`
+    <h2>✨ ${title} 완료!</h2>
+    <div class="modal-sub">${msg}</div>
+    <div class="compare-box">
+      <div class="cmp-col">
+        <div class="ico">${beforeObj.ico}</div>
+        <strong>${beforeObj.name}</strong>
+        <span>${beforeObj.note}</span>
+      </div>
+      <div style="font-size:20px; color:var(--gold); font-weight:900;">➡</div>
+      <div class="cmp-col after">
+        <div class="ico">${afterObj.ico}</div>
+        <strong>${afterObj.name}</strong>
+        <span>${afterObj.note}</span>
+      </div>
+    </div>
+    <button class="modal-btn" onclick="closeModal()">확인 (카페에 반영됨!)</button>
+  `);
+}
+
+function renameCafe() {
+  const n = prompt("나만의 동화 카페 이름을 입력하세요!", state.cafeName);
+  if (n && n.trim()) {
+    state.cafeName = n.trim().slice(0, 14);
+    saveState();
+    renderHeader();
+  }
+}
+
+function renderHeader() {
+  document.getElementById("cafeName").textContent = state.cafeName;
+  document.getElementById("moneyText").textContent = state.money.toLocaleString();
+  document.getElementById("lvText").textContent = `LV.${state.level}`;
+  const todayDone = state.lastPlayDate === getTodayStr();
+  document.getElementById("streakText").textContent = todayDone ? `✅ ${state.streakDays}일 출석` : `🔥 ${state.streakDays}일 연속`;
+  const need = xpNeeded(state.level);
+  const pct = Math.min(100, Math.round((state.xp / need) * 100));
+  document.getElementById("xpFill").style.width = pct + "%";
+  document.getElementById("xpText").textContent = `${state.xp}/${need}`;
+}
+
+function switchTab(tab, el) {
+  currentTab = tab;
+  document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
+  if (el) el.classList.add("active");
+  renderMain();
+}
+
+// ================= 카이로소프트 스타일 16비트 픽셀 아트 렌더러 =================
+// 10x10 디저트 픽셀 스프라이트 데이터
+const PX_DESSERTS = {
+  milk: [
+    "....WW....",
+    "...PPPP...",
+    "...WWWW...",
+    "..WWWWWW..",
+    "..WPPPPW..",
+    "..WWWWWW..",
+    "..WPPPPW..",
+    "..WWWWWW..",
+    "..WWWWWW..",
+    "...BBBB..."
+  ],
+  macaron: [
+    "..........",
+    "...PPPP...",
+    "..PPPPPP..",
+    "..WWWWWW..",
+    "..YYYYYY..",
+    "..MMMMMM..",
+    "..WWWWWW..",
+    "..CCCCCC..",
+    "..........",
+    ".........."
+  ],
+  pudding: [
+    "....RR....",
+    "...BBBB...",
+    "..YYYYYY..",
+    "..YYYYYY..",
+    ".YYYYYYYY.",
+    ".YYYYYYYY.",
+    ".BBBBBBBB.",
+    "..WWWWWW..",
+    "..........",
+    ".........."
+  ],
+  cake: [
+    "....RR....",
+    "...RRRR...",
+    "..WWWWWW..",
+    ".WWWWWWWW.",
+    ".PPPPPPPP.",
+    ".WWWWWWWW.",
+    ".BBBBBBBB.",
+    ".WWWWWWWW.",
+    "..........",
+    ".........."
+  ],
+  waffle: [
+    "....RR....",
+    "...WWWW...",
+    "..YYYYYY..",
+    ".YBYBYBYB.",
+    ".YYYYYYYY.",
+    ".YBYBYBYB.",
+    "..YYYYYY..",
+    "...WWWW...",
+    "..........",
+    ".........."
+  ],
+  tart: [
+    "...RRRR...",
+    "..RRRRRR..",
+    "..PPPPPP..",
+    ".YYYYYYYY.",
+    ".YBBBBBBY.",
+    "..YYYYYY..",
+    "..........",
+    "..........",
+    "..........",
+    ".........."
+  ],
+  roll: [
+    "..........",
+    "...GGGG...",
+    "..GGGGGG..",
+    ".GGWWWWGG.",
+    ".GWPPPPWG.",
+    ".GWPBBPWG.",
+    ".GGWWWWGG.",
+    "..GGGGGG..",
+    "..........",
+    ".........."
+  ],
+  parfait: [
+    "....RR....",
+    "...PPPP...",
+    "..WWWWWW..",
+    "..YYYYYY..",
+    "...PPPP...",
+    "...WWWW...",
+    "....CC....",
+    "....CC....",
+    "..CCCCCC..",
+    ".........."
+  ],
+  cream: [
+    "....WW....",
+    "...WWWW...",
+    "..WWWWWW..",
+    ".YYYYYYYY.",
+    ".YWWWWWWY.",
+    ".YYYYYYYY.",
+    "..YYYYYY..",
+    "..........",
+    "..........",
+    ".........."
+  ],
+  pie: [
+    "..........",
+    "....WW....",
+    "...WWWW...",
+    "..YYYYYY..",
+    ".YWWWWWWY.",
+    ".YYYYYYYY.",
+    "..........",
+    "..........",
+    "..........",
+    ".........."
+  ],
+  ice: [
+    "....RR....",
+    "...YYYY...",
+    "..YYYYYY..",
+    ".YYYYYYYY.",
+    ".WWWWWWWW.",
+    "..PPPPPP..",
+    "...PPPP...",
+    "..........",
+    "..........",
+    ".........."
+  ],
+  tea: [
+    "....W.W...",
+    ".....W....",
+    "..PPPPPP..",
+    "..PRRRRP.P",
+    "..PPPPPP.P",
+    "..PPPPPPP.",
+    "...PPPP...",
+    ".WWWWWWWW.",
+    "..........",
+    ".........."
+  ]
+};
+
+const PX_PALETTE = {
+  W: "#ffffff", P: "#ff7eb6", R: "#ff4d6d", Y: "#ffd166",
+  B: "#8d5524", M: "#a2d2ff", C: "#64dfdf", G: "#5ce1a6"
+};
+
+function drawPixelDessert(ctx, type, ox, oy, scale, locked = false) {
+  const grid = PX_DESSERTS[type] || PX_DESSERTS.cake;
+  for (let r = 0; r < 10; r++) {
+    for (let c = 0; c < 10; c++) {
+      const ch = grid[r][c];
+      if (ch === ".") continue;
+      ctx.fillStyle = locked ? "#4a2e52" : (PX_PALETTE[ch] || "#fff");
+      ctx.fillRect(ox + c * scale, oy + r * scale, scale, scale);
+    }
+  }
+}
+
+// 카이로소프트 스타일 12x14 미니 사람 도트 캐릭터 그리기
+function drawPixelPerson(ctx, x, y, scale, hairCol, dressCol, isChef = false, stepFrame = 0) {
+  const px = (gx, gy, w, h, col) => {
+    ctx.fillStyle = col;
+    ctx.fillRect(Math.round(x + gx * scale), Math.round(y + gy * scale), w * scale, h * scale);
+  };
+  // 그림자
+  px(2, 13, 8, 1, "rgba(0,0,0,0.35)");
+  // 모자 or 리본
+  if (isChef) {
+    px(3, 0, 6, 2, "#ffffff");
+    px(2, 2, 8, 1, "#ff7eb6");
+  } else {
+    px(3, 1, 2, 1, "#ff7eb6");
+    px(7, 1, 2, 1, "#ff7eb6");
+  }
+  // 머리카락 & 얼굴
+  px(2, 2, 8, 5, hairCol);
+  px(3, 3, 6, 4, "#ffe5d9");
+  // 눈 (2픽셀)
+  px(4, 5, 1, 1, "#2b1528");
+  px(7, 5, 1, 1, "#2b1528");
+  // 볼터치
+  px(3, 6, 1, 1, "#ff8fab");
+  px(8, 6, 1, 1, "#ff8fab");
+  // 드레스 & 앞치마
+  px(2, 7, 8, 4, dressCol);
+  if (isChef) px(4, 8, 4, 3, "#ffffff");
+  // 팔 & 걷기 다리 애니메이션
+  px(1, 8, 1, 2, "#ffe5d9");
+  px(10, 8, 1, 2, "#ffe5d9");
+  if (stepFrame % 2 === 0) {
+    px(3, 11, 2, 2, "#5c3c36");
+    px(7, 11, 2, 2, "#5c3c36");
+  } else {
+    px(4, 11, 2, 2, "#5c3c36");
+    px(6, 11, 2, 2, "#5c3c36");
+  }
+}
+
+let hallAnimId = null;
+let hallTick = 0;
+
+function stopHallAnim() {
+  if (hallAnimId) {
+    cancelAnimationFrame(hallAnimId);
+    hallAnimId = null;
+  }
+}
+
+// 1) 카페 홀 실시간 픽셀 애니메이션
+function startPixelHallCanvas() {
+  stopHallAnim();
+  const canvas = document.getElementById("pxHallCanvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  ctx.imageSmoothingEnabled = false;
+
+  const intLv = state.upgrades.interior || 1;
+  const completedCount = getCompletedMenus().length;
+
+  // 움직이는 캐릭터 목록 (주인공 파티시에 + 채용 직원 + 손님)
+  const actors = [
+    { x: 46, y: 54, tx: 118, ty: 54, hair: "#ffd166", dress: "#ff7eb6", chef: true, speed: 0.35 }
+  ];
+  state.hiredStaff.forEach((sid, idx) => {
+    const st = STAFF_LIST.find(x => x.id === sid);
+    if (st) {
+      actors.push({
+        x: 70 + idx * 35, y: 66 + (idx % 2) * 14,
+        tx: 160 + idx * 28, ty: 66 + (idx % 2) * 14,
+        hair: st.hair, dress: st.dress, chef: true, speed: 0.28 + idx * 0.04
+      });
+    }
+  });
+  // 손님들 (기본 2명 + 인테리어 레벨에 따라 증가)
+  const custList = [
+    { x: 184, y: 88, hair: "#6b4f4b", dress: "#a2d2ff" },
+    { x: 242, y: 102, hair: "#b56576", dress: "#ffd166" }
+  ];
+  if (intLv >= 2) custList.push({ x: 294, y: 86, hair: "#5e60ce", dress: "#ffafcc" });
+  if (intLv >= 5) custList.push({ x: 230, y: 66, hair: "#e07a5f", dress: "#80ed99" });
+
+  function renderFrame() {
+    hallTick++;
+    ctx.clearRect(0, 0, 340, 165);
+
+    // 1. 벽면 (인테리어 레벨별 동화 벽지)
+    const wallBg = intLv >= 6 ? "#522546" : intLv >= 3 ? "#4a2545" : "#3a203b";
+    ctx.fillStyle = wallBg;
+    ctx.fillRect(0, 0, 340, 46);
+    // 벽 몰딩
+    ctx.fillStyle = "#ff7eb6";
+    ctx.fillRect(0, 44, 340, 3);
+
+    // 2. 바닥 타일 (인테리어 레벨별 체커보드)
+    const tA = intLv >= 4 ? "#fff0f5" : intLv >= 2 ? "#f8edeb" : "#d4a373";
+    const tB = intLv >= 4 ? "#ffd6e7" : intLv >= 2 ? "#fcd5ce" : "#bc8a5f";
+    const ts = 16;
+    for (let r = 0; r < 8; r++) {
+      for (let c = 0; c < 22; c++) {
+        ctx.fillStyle = (r + c) % 2 === 0 ? tA : tB;
+        ctx.fillRect(c * ts, 47 + r * ts, ts, ts);
+      }
+    }
+
+    // 로열 카펫 (인테리어 Lv.4 이상)
+    if (intLv >= 4) {
+      ctx.fillStyle = "#e05297";
+      ctx.fillRect(170, 62, 146, 82);
+      ctx.strokeStyle = "#ffd166";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(172, 64, 142, 78);
+    }
+
+    // 3. 벽 창문 & 꽃장식 & 샹들리에
+    [28, 110, 260].forEach(wx => {
+      ctx.fillStyle = "#a2d2ff";
+      ctx.fillRect(wx, 10, 26, 24);
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(wx, 10, 26, 24);
+      ctx.beginPath();
+      ctx.moveTo(wx + 13, 10); ctx.lineTo(wx + 13, 34);
+      ctx.moveTo(wx, 22); ctx.lineTo(wx + 26, 22);
+      ctx.stroke();
+    });
+    if (intLv >= 3) {
+      // 핑크 꽃 화환
+      [74, 195].forEach(fx => {
+        ctx.fillStyle = "#5ce1a6"; ctx.fillRect(fx - 8, 16, 16, 12);
+        ctx.fillStyle = "#ff7eb6"; ctx.fillRect(fx - 5, 14, 4, 4); ctx.fillRect(fx + 2, 20, 4, 4);
+      });
+    }
+    if (intLv >= 4) {
+      // 황금 샹들리에
+      ctx.fillStyle = "#ffd166";
+      ctx.fillRect(184, 2, 4, 8);
+      ctx.fillRect(174, 10, 24, 4);
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(174, 7, 3, 3); ctx.fillRect(185, 7, 3, 3); ctx.fillRect(195, 7, 3, 3);
+    }
+
+    // 4. 주방 오븐 & 작업대
+    ctx.fillStyle = "#adb5bd";
+    ctx.fillRect(14, 34, 34, 34);
+    ctx.fillStyle = "#ff9f1c";
+    ctx.fillRect(19, 44, 24, 16); // 따뜻한 오븐 불빛
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(14, 32, 34, 4);
+
+    // 5. 유리 디저트 쇼케이스 (카운터)
+    ctx.fillStyle = "#ffafcc";
+    ctx.fillRect(62, 48, 86, 24);
+    ctx.fillStyle = "#caf0f8";
+    ctx.fillRect(66, 40, 78, 14);
+    ctx.strokeStyle = "#ffffff";
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(66, 40, 78, 14);
+
+    // 진열대 안 미니 도트 케이크 4개
+    const showMenus = getCompletedMenus().slice(0, 4);
+    showMenus.forEach((m, i) => {
+      drawPixelDessert(ctx, m.pxType, 70 + i * 18, 41, 1.2, false);
+    });
+
+    // 6. 손님 테이블 & 앉은 손님 + 말풍선
+    const tables = [
+      { x: 184, y: 102 },
+      { x: 244, y: 116 }
+    ];
+    if (intLv >= 2) tables.push({ x: 294, y: 100 });
+    if (intLv >= 5) tables.push({ x: 230, y: 80 });
+
+    tables.forEach((tb, idx) => {
+      const cust = custList[idx];
+      if (cust) {
+        drawPixelPerson(ctx, cust.x, cust.y - 16, 1.6, cust.hair, cust.dress, false, 0);
+        // 주기적으로 하트/음표 말풍선
+        if (Math.floor((hallTick + idx * 40) / 60) % 2 === 0) {
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(cust.x + 4, cust.y - 29, 14, 10);
+          ctx.fillStyle = idx % 2 === 0 ? "#ff4d6d" : "#ff9f1c";
+          ctx.fillRect(cust.x + 8, cust.y - 26, 6, 4);
+        }
+      }
+      // 원형 픽셀 테이블
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(tb.x - 2, tb.y, 24, 10);
+      ctx.fillStyle = "#ff7eb6";
+      ctx.fillRect(tb.x, tb.y + 8, 20, 4);
+      ctx.fillStyle = "#8d5524";
+      ctx.fillRect(tb.x + 8, tb.y + 12, 4, 6);
+    });
+
+    // 7. 걸어다니는 파티시에 & 채용 직원 애니메이션
+    actors.forEach((ac, idx) => {
+      const dx = ac.tx - ac.x;
+      if (Math.abs(dx) < 1.5) {
+        // 목표 왕복 전환
+        const homeX = idx === 0 ? 44 : 72 + idx * 32;
+        const workX = idx === 0 ? 122 : 165 + idx * 25;
+        ac.tx = Math.abs(ac.x - homeX) < 10 ? workX : homeX;
+      } else {
+        ac.x += Math.sign(dx) * ac.speed;
+      }
+      drawPixelPerson(ctx, ac.x, ac.y, 1.7, ac.hair, ac.dress, ac.chef, Math.floor(hallTick / 14));
+    });
+
+    // 8. 상단 상태 라벨
+    ctx.fillStyle = "rgba(34, 19, 38, 0.78)";
+    ctx.fillRect(6, 4, 152, 16);
+    ctx.fillStyle = "#ffd166";
+    ctx.font = "bold 9.5px Malgun Gothic, sans-serif";
+    ctx.fillText(`출시 메뉴 ${completedCount}/20 · 직원 ${1 + state.hiredStaff.length}명`, 12, 15);
+
+    hallAnimId = requestAnimationFrame(renderFrame);
+  }
+  renderFrame();
+}
+
+// 2) 진열대 쇼케이스 픽셀 캔버스 (20종 디저트)
+function renderShowcaseCanvas() {
+  stopHallAnim();
+  const canvas = document.getElementById("pxShowcaseCanvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  ctx.imageSmoothingEnabled = false;
+
+  ctx.fillStyle = "#26142b";
+  ctx.fillRect(0, 0, 340, 165);
+
+  // 4단 유리 선반
+  for (let row = 0; row < 4; row++) {
+    const sy = 12 + row * 38;
+    ctx.fillStyle = "#3b2042";
+    ctx.fillRect(10, sy, 320, 30);
+    ctx.fillStyle = "#ff7eb6";
+    ctx.fillRect(10, sy + 28, 320, 3);
+
+    for (let col = 0; col < 5; col++) {
+      const idx = row * 5 + col;
+      const m = MENUS[idx];
+      const unlocked = (state.menuProgress[m.id] || 0) >= 4;
+      const mx = 22 + col * 62;
+      drawPixelDessert(ctx, m.pxType, mx + 8, sy + 3, 2.2, !unlocked);
+      if (unlocked) {
+        ctx.fillStyle = "#ffd166";
+        ctx.fillRect(mx + 34, sy + 4, 5, 5);
+      }
+    }
+  }
+}
+
+// 3) 동화 마을 체인점 픽셀 맵 캔버스
+function renderTownMapCanvas() {
+  stopHallAnim();
+  const canvas = document.getElementById("pxTownCanvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  ctx.imageSmoothingEnabled = false;
+
+  // 파스텔 하늘 & 초원
+  ctx.fillStyle = "#3b2854";
+  ctx.fillRect(0, 0, 340, 44);
+  ctx.fillStyle = "#2d5a4c";
+  ctx.fillRect(0, 44, 340, 121);
+
+  // 반짝이는 별 & 구름
+  ctx.fillStyle = "#ffd166";
+  [[30,14],[95,22],[180,12],[275,18],[315,28]].forEach(([sx,sy]) => ctx.fillRect(sx, sy, 3, 3));
+
+  // 파스텔 강물 & 다리
+  ctx.fillStyle = "#4ea8de";
+  ctx.fillRect(0, 104, 340, 14);
+  ctx.fillStyle = "#f4a261";
+  ctx.fillRect(154, 101, 24, 20);
+
+  // 돌길 연결선
+  ctx.fillStyle = "#e9d8a6";
+  ctx.fillRect(54, 76, 224, 6);
+  ctx.fillRect(164, 76, 6, 56);
+
+  // 4개 체인점 건물 위치
+  const spots = [
+    { b: BRANCHES[0], x: 34,  y: 52, roof: "#ff7eb6" },
+    { b: BRANCHES[1], x: 118, y: 52, roof: "#5ce1a6" },
+    { b: BRANCHES[2], x: 204, y: 52, roof: "#ffd166" },
+    { b: BRANCHES[3], x: 268, y: 114, roof: "#c77dff" }
+  ];
+
+  spots.forEach((sp, i) => {
+    const opened = state.unlockedBranches.includes(sp.b.id);
+    // 건물 본체
+    ctx.fillStyle = opened ? "#fff0f5" : "#4a3552";
+    ctx.fillRect(sp.x, sp.y + 10, 36, 22);
+    // 지붕
+    ctx.fillStyle = opened ? sp.roof : "#6c5275";
+    ctx.fillRect(sp.x - 3, sp.y + 4, 42, 7);
+    ctx.fillRect(sp.x + 3, sp.y, 30, 4);
+    // 문 & 창문
+    ctx.fillStyle = opened ? "#ff4d6d" : "#2b192e";
+    ctx.fillRect(sp.x + 14, sp.y + 20, 8, 12);
+    ctx.fillStyle = opened ? "#ffd166" : "#3a2540";
+    ctx.fillRect(sp.x + 5, sp.y + 14, 6, 6);
+    ctx.fillRect(sp.x + 25, sp.y + 14, 6, 6);
+
+    // 라벨
+    ctx.fillStyle = opened ? "#ffffff" : "#b89bb5";
+    ctx.font = "bold 9px Malgun Gothic, sans-serif";
+    ctx.fillText(`${i + 1}호점${opened ? '' : '🔒'}`, sp.x + 2, sp.y + 42);
+  });
+}
+
+function renderMain() {
+  renderHeader();
+  const box = document.getElementById("mainView");
+  if (currentTab === "cafe") renderCafeTab(box);
+  else if (currentTab === "staff") renderStaffTab(box);
+  else if (currentTab === "upgrade") renderUpgradeTab(box);
+  else renderDictTab(box);
+}
+
+// ================= 탭 1: 카페 경영 & 신메뉴 베이킹 =================
+function useVipTicket() {
+  if (state.vipTickets <= 0 || !state.activeEvent) return;
+  state.vipTickets--;
+  state.activeEvent = null;
+  playTone("ok");
+  saveState();
+  renderMain();
+}
+
+function tryOpenNextBranch() {
+  const nextIdx = state.unlockedBranches.length;
+  if (nextIdx >= BRANCHES.length) return;
+  const nb = BRANCHES[nextIdx];
+  if (state.money < nb.reqCost || state.masteredHanja.length < nb.reqHanja) {
+    showModal(`
+      <h2>🔒 ${nb.name} 오픈 조건</h2>
+      <div class="modal-sub">
+        ${nb.desc}<br><br>
+        필요 자금: <strong style="color:var(--gold);">$${nb.reqCost.toLocaleString()}</strong> (현재 $${state.money.toLocaleString()})<br>
+        습득 한자: <strong style="color:var(--mint);">${nb.reqHanja}자 이상</strong> (현재 ${state.masteredHanja.length}자)
+      </div>
+      <button class="modal-btn" onclick="closeModal()">열심히 베이킹하기 🍰</button>
+    `);
+    return;
+  }
+  const prevMult = getBranchMult();
+  state.money -= nb.reqCost;
+  state.unlockedBranches.push(nb.id);
+  state.selectedBranch = nb.id;
+  saveState();
+  renderMain();
+  showCompareModal(
+    "신규 체인점 오픈",
+    { ico: "🏪", name: `${nextIdx}개 지점 운영`, note: `체인점 매출 x${prevMult}` },
+    { ico: "🏰", name: nb.name, note: `체인점 매출 x${nb.mult}` },
+    `${nb.name}이 동화 마을에 새로 문을 열었습니다! 새로운 디저트 레시피가 해금되었습니다.`
+  );
+}
+
+function renderCafeTab(box) {
+  const completedMenus = getCompletedMenus();
+  const nextBranch = BRANCHES[state.unlockedBranches.length];
+  const canOpenBranch = nextBranch && state.money >= nextBranch.reqCost && state.masteredHanja.length >= nextBranch.reqHanja;
+
+  let canvasHtml = "";
+  if (visualTab === "hall") canvasHtml = `<canvas id="pxHallCanvas" class="px-canvas ph-canvas" width="340" height="165"></canvas>`;
+  else if (visualTab === "showcase") canvasHtml = `<canvas id="pxShowcaseCanvas" class="px-canvas ph-canvas" width="340" height="165"></canvas>`;
+  else canvasHtml = `<canvas id="pxTownCanvas" class="px-canvas ph-canvas" width="340" height="165"></canvas>`;
+
+  let eventHtml = "";
+  if (state.activeEvent === "vip_cake") {
+    eventHtml = `
+      <div class="event-banner">
+        <div>
+          <div class="ev-title">🎂 VIP 생일케이크 특별 주문!</div>
+          <div class="ev-desc">방치하면 예약 취소 위약금 -$90 & 매출 -50%!<br>이전에 배운 한자 <strong>백지 기억 쓰기 3개</strong>로 케이크를 완성하세요.</div>
+        </div>
+        <div class="ev-actions">
+          <button class="ev-btn" onclick="startCrisisMission('vip_cake')">케이크 제작</button>
+          ${state.vipTickets > 0 ? `<button class="ev-sub-btn" onclick="useVipTicket()">찬스권 (${state.vipTickets})</button>` : ""}
+        </div>
+      </div>
+    `;
+  } else if (state.activeEvent === "critic") {
+    eventHtml = `
+      <div class="event-banner critic">
+        <div>
+          <div class="ev-title">⭐ 유명 디저트 평론가 방문!</div>
+          <div class="ev-desc">방치하고 일반 영업을 하면 평점 하락 -$110!<br><strong>일상 한자 어휘 5문제</strong>로 맛집 인증을 받으세요.</div>
+        </div>
+        <div class="ev-actions">
+          <button class="ev-btn" onclick="startCrisisMission('critic')">시식 응대</button>
+          ${state.vipTickets > 0 ? `<button class="ev-sub-btn" onclick="useVipTicket()">찬스권 (${state.vipTickets})</button>` : ""}
+        </div>
+      </div>
+    `;
+  }
+
+  const branchMenus = MENUS.filter(m => m.branch === state.selectedBranch);
+  const stepNames = ["1.레시피연구", "2.재료계량", "3.오븐베이킹", "4.시식출시"];
+  const actionLabels = [
+    "✍️ 1단계: 레시피 연구 & 터치 획순 쓰기 (0%→25%)",
+    "🥣 2단계: 재료 계량 & 훈·음 매칭 (25%→50%)",
+    "♨️ 3단계: 오븐 베이킹 & 어휘 빈칸 (50%→75%)",
+    "🍰 4단계: 시식회 & 백지 암기 심사 (75%→100%)"
+  ];
+
+  let html = `
+    <div class="pixel-hub">
+      <div class="ph-tabs">
+        <button class="ph-tab ${visualTab==='hall'?'active':''}" onclick="visualTab='hall';renderMain()">🍰 카페 홀</button>
+        <button class="ph-tab ${visualTab==='showcase'?'active':''}" onclick="visualTab='showcase';renderMain()">🧁 진열대</button>
+        <button class="ph-tab ${visualTab==='map'?'active':''}" onclick="visualTab='map';renderMain()">🏘️ 체인점</button>
+      </div>
+      <div class="ph-stage">${canvasHtml}</div>
+      <div class="ph-footer">
+        <span>습득 한자: <strong style="color:var(--gold);">${state.masteredHanja.length}/100자</strong> · 메뉴 <strong style="color:var(--mint);">${completedMenus.length}/20</strong></span>
+        ${nextBranch
+          ? `<button class="branch-btn ${canOpenBranch ? '' : 'locked'}" onclick="tryOpenNextBranch()">${canOpenBranch ? `🎉 ${nextBranch.short} 오픈!` : `🔒 ${nextBranch.short} 조건`}</button>`
+          : `<span style="color:var(--gold); font-weight:900;">👑 전 지점 오픈</span>`
+        }
+      </div>
+    </div>
+
+    ${eventHtml}
+
+    <div class="section-title">
+      <span>🧁 체인점별 신메뉴 개발 (4단계 베이킹 공정)</span>
+    </div>
+    <div class="branch-tabs">
+      ${BRANCHES.map(b => {
+        const opened = state.unlockedBranches.includes(b.id);
+        const doneCnt = MENUS.filter(m => m.branch === b.id && (state.menuProgress[m.id] || 0) >= 4).length;
+        return `
+          <div class="b-tab ${state.selectedBranch === b.id ? 'active' : ''}" onclick="state.selectedBranch='${b.id}';renderMain()">
+            <strong>${b.short} ${opened ? '' : '🔒'}</strong>
+            <span>${opened ? `${doneCnt}/5 출시` : '미오픈'}</span>
+          </div>
+        `;
+      }).join("")}
+    </div>
+  `;
+
+  branchMenus.forEach(m => {
+    const unlocked = isMenuUnlocked(m);
+    const prog = state.menuProgress[m.id] || 0;
+    const isDone = prog >= 4;
+    const hanjas = getMenuHanja(m.id);
+
+    html += `
+      <div class="menu-card ${isDone ? 'done' : unlocked ? '' : 'locked'}">
+        <div class="menu-top">
+          <div class="menu-title-wrap">
+            <div class="menu-px-box"><canvas id="miniPx_${m.id}" class="px-canvas" width="24" height="24"></canvas></div>
+            <div>
+              <div class="menu-name">${m.name}</div>
+              <div style="font-size:11px; color:var(--muted);">${m.grade} 한자 5자 · 기본 판매가 $${m.price}</div>
+            </div>
+          </div>
+          <span class="menu-status">${isDone ? '✅ 진열 판매 중' : unlocked ? `완성도 ${prog * 25}%` : '🔒 잠김'}</span>
+        </div>
+        <div class="hanja-row">
+          ${hanjas.map(h => `<span class="hz-pill"><b>${h.c}</b>${h.he}</span>`).join("")}
+        </div>
+        <div class="bake-steps">
+          ${stepNames.map((st, i) => {
+            const cls = prog > i ? "done" : (unlocked && prog === i) ? "curr" : "";
+            return `<div class="b-step ${cls}">${prog > i ? '✓ ' : ''}${st}</div>`;
+          }).join("")}
+        </div>
+        <button class="bake-btn" ${unlocked ? `onclick="startMenuMission('${m.id}')"` : "disabled"}>
+          ${!unlocked ? '🔒 이전 메뉴 출시 또는 체인점 오픈 필요' : isDone ? `🍰 정기 손님 맞이 & 복습 판매 ($${m.price})` : actionLabels[prog]}
+        </button>
+      </div>
+    `;
+  });
+
+  box.innerHTML = html;
+
+  // 미니 픽셀 디저트 아이콘 그리기
+  branchMenus.forEach(m => {
+    const mc = document.getElementById(`miniPx_${m.id}`);
+    if (mc) {
+      const mctx = mc.getContext("2d");
+      mctx.imageSmoothingEnabled = false;
+      drawPixelDessert(mctx, m.pxType, 2, 2, 2, false);
+    }
+  });
+
+  if (visualTab === "hall") startPixelHallCanvas();
+  else if (visualTab === "showcase") renderShowcaseCanvas();
+  else renderTownMapCanvas();
+}
+
+// ================= 탭 2: 동화 직원 채용 =================
+function renderStaffTab(box) {
+  stopHallAnim();
+  let html = `
+    <div class="section-title">
+      <span>🧚 동화 파티시에 & 직원 채용</span>
+      <span>채용 ${state.hiredStaff.length} / ${STAFF_LIST.length}명</span>
+    </div>
+  `;
+  STAFF_LIST.forEach(st => {
+    const hired = state.hiredStaff.includes(st.id);
+    const canHire = !hired && state.money >= st.cost;
+    html += `
+      <div class="shop-item ${hired ? 'hired' : ''}">
+        <div class="shop-left">
+          <div class="shop-icon"><canvas id="staffPx_${st.id}" class="px-canvas" width="32" height="36"></canvas></div>
+          <div>
+            <div class="shop-title">${st.name}</div>
+            <div class="shop-desc">${st.role} · <strong style="color:var(--gold);">${st.desc}</strong></div>
+          </div>
+        </div>
+        ${hired
+          ? `<button class="btn btn-hired">근무 중</button>`
+          : `<button class="btn ${canHire ? 'btn-buy' : 'btn-disabled'}" onclick="hireStaff('${st.id}')">💰 ${st.cost.toLocaleString()}</button>`
+        }
+      </div>
+    `;
+  });
+  box.innerHTML = html;
+
+  STAFF_LIST.forEach(st => {
+    const sc = document.getElementById(`staffPx_${st.id}`);
+    if (sc) {
+      const sctx = sc.getContext("2d");
+      sctx.imageSmoothingEnabled = false;
+      drawPixelPerson(sctx, 4, 4, 2, st.hair, st.dress, true, 0);
+    }
+  });
+}
+
+function hireStaff(id) {
+  const st = STAFF_LIST.find(x => x.id === id);
+  if (!st || state.hiredStaff.includes(id) || state.money < st.cost) return;
+  state.money -= st.cost;
+  state.hiredStaff.push(id);
+  saveState();
+  renderMain();
+  showCompareModal(
+    "신규 직원 채용",
+    { ico: "👩‍🍳", name: `직원 ${state.hiredStaff.length}명`, note: "기존 매장 인력" },
+    { ico: "🧚", name: st.name, note: st.desc },
+    `${st.name}님이 카페 홀에 출근했습니다! 카페 홀 탭에서 일하는 모습을 확인해 보세요.`
+  );
+}
+
+// ================= 탭 3: 인테리어 & 기술 업그레이드 =================
+function renderUpgradeTab(box) {
+  stopHallAnim();
+  let html = `<div class="section-title">🎀 제빵 기술 · 인테리어 · 테이블웨어 업그레이드</div>`;
+  CAFE_UPGRADES.forEach(u => {
+    const lv = state.upgrades[u.key] || 1;
+    const cur = u.items[lv - 1];
+    const isMax = lv >= u.items.length;
+    const next = isMax ? null : u.items[lv];
+    const canBuy = !isMax && state.money >= next.cost;
+    html += `
+      <div class="shop-item">
+        <div class="shop-left">
+          <div class="shop-icon">${cur.ico}</div>
+          <div>
+            <div class="shop-title">${u.name} <span style="color:var(--pink); font-size:11px;">Lv.${lv}/${u.items.length}</span></div>
+            <div class="shop-desc">
+              현재: <strong style="color:#fff">${cur.name}</strong> (${cur.note})<br>
+              ${!isMax ? `<span style="color:var(--mint)">다음: ${next.ico} ${next.name} (${next.note})</span>` : `<span style="color:var(--gold)">★ 최고 등급 달성!</span>`}
+            </div>
+          </div>
+        </div>
+        ${isMax ? `<button class="btn btn-hired">MAX</button>` : `<button class="btn ${canBuy ? 'btn-buy' : 'btn-disabled'}" onclick="buyCafeUpgrade('${u.key}')">💰 ${next.cost.toLocaleString()}</button>`}
+      </div>
+    `;
+  });
+  box.innerHTML = html;
+}
+
+function buyCafeUpgrade(key) {
+  const u = CAFE_UPGRADES.find(x => x.key === key);
+  const lv = state.upgrades[key] || 1;
+  if (lv >= u.items.length) return;
+  const cur = u.items[lv - 1];
+  const next = u.items[lv];
+  if (state.money < next.cost) return;
+  state.money -= next.cost;
+  state.upgrades[key] = lv + 1;
+  saveState();
+  renderMain();
+  showCompareModal(
+    u.name,
+    { ico: cur.ico, name: cur.name, note: cur.note },
+    { ico: next.ico, name: next.name, note: next.note },
+    "카페 분위기와 수익성이 한 단계 업그레이드되었습니다!"
+  );
+}
+
+// ================= 탭 4: 한자 레시피 도감 (100자) =================
+function renderDictTab(box) {
+  stopHallAnim();
+  const filters = [
+    { id: "all", label: "전체 (100)" },
+    { id: "mastered", label: `습득 완료 (${state.masteredHanja.length})` },
+    { id: "b1", label: "1호점 (7급복습)" },
+    { id: "b2", label: "2호점 (6급Ⅱ)" },
+    { id: "b3", label: "3호점 (6급Ⅱ·6급)" },
+    { id: "b4", label: "4호점 (6급)" }
+  ];
+  const list = HANJA_BANK.filter(h => {
+    if (dictFilter === "mastered") return state.masteredHanja.includes(h.c);
+    if (dictFilter === "all") return true;
+    const m = MENUS.find(x => x.id === h.menu);
+    return m && m.branch === dictFilter;
+  });
+
+  let html = `
+    <div class="filter-bar">
+      ${filters.map(f => `<button class="f-pill ${dictFilter === f.id ? 'active' : ''}" onclick="dictFilter='${f.id}';renderMain()">${f.label}</button>`).join("")}
+    </div>
+    <div class="card" style="padding:4px 12px;">
+  `;
+  if (list.length === 0) {
+    html += `<div style="padding:24px; text-align:center; color:var(--muted); font-size:13px;">해당 조건의 한자가 없습니다.</div>`;
+  } else {
+    list.forEach(h => {
+      const m = MENUS.find(x => x.id === h.menu);
+      const done = state.masteredHanja.includes(h.c);
+      html += `
+        <div class="hz-row">
+          <div class="hz-big-char" onclick="showStrokeHintModal('${h.c}')">${h.c}</div>
+          <div style="flex:1;">
+            <div style="font-size:15px; font-weight:800; color:#fff;">
+              ${h.he} <span style="font-size:11px; color:var(--muted);">(${h.p.length}획)</span>
+              ${done ? `<span style="font-size:10px; background:rgba(92,225,166,0.2); color:var(--mint); padding:2px 6px; border-radius:5px; margin-left:4px;">습득완료</span>` : ""}
+            </div>
+            <div style="font-size:12px; color:var(--pink); margin-top:2px;">활용: ${h.ex}</div>
+            <div style="font-size:11px; color:var(--muted); margin-top:1px;">${m.name} (${m.grade})</div>
+          </div>
+          <button class="spk-mini" title="획순 보기" onclick="showStrokeHintModal('${h.c}')">🎬</button>
+          <button class="spk-mini" title="발음 듣기" onclick="speakKo('${h.he}. ${h.ex}')">🔊</button>
+        </div>
+      `;
+    });
+  }
+  html += `</div>`;
+  box.innerHTML = html;
+}
+
+// ================= 🎬 획순 애니메이션 힌트 팝업 =================
+function showStrokeHintModal(charStr) {
+  const h = HANJA_BANK.find(x => x.c === charStr);
+  if (!h) return;
+  const strokesSvg = h.p.map((d, idx) => {
+    const startPt = parseStrokePts(d, 1)[0];
+    const delay = (idx * 0.55).toFixed(2);
+    return `
+      <path d="${d}" fill="none" stroke="#46294d" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="${d}" fill="none" stroke="#ffd166" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"
+            class="anim-stroke" style="animation-delay:${delay}s;"/>
+      <circle cx="${startPt.x}" cy="${startPt.y}" r="6.5" fill="#ff4d6d" stroke="#fff" stroke-width="1.2"/>
+      <text x="${startPt.x}" y="${startPt.y + 2.8}" text-anchor="middle" font-size="8" font-weight="900" fill="#fff">${idx + 1}</text>
+    `;
+  }).join("");
+
+  showModal(`
+    <h2>🎬 ${h.c} (${h.he}) 획순 힌트</h2>
+    <div class="modal-sub">빨간 숫자 <strong>1 → 2 → 3</strong> 순서대로 생크림 선을 그어보세요!</div>
+    <div class="hint-svg-box">
+      <svg viewBox="0 0 100 100" width="190" height="190">
+        <line x1="50" y1="0" x2="50" y2="100" stroke="#361f3d" stroke-width="1" stroke-dasharray="3 3"/>
+        <line x1="0" y1="50" x2="100" y2="50" stroke="#361f3d" stroke-width="1" stroke-dasharray="3 3"/>
+        ${strokesSvg}
+      </svg>
+    </div>
+    <div style="display:flex; gap:8px;">
+      <button class="modal-btn" style="background:#46294d;color:#fff;" onclick="showStrokeHintModal('${h.c}')">🔄 다시 재생</button>
+      <button class="modal-btn" onclick="closeModal()">닫고 쓰기 🍰</button>
+    </div>
+  `);
+}
+
+// ================= 4단계 베이킹 공정 & 터치 쓰기 엔진 =================
+let mission = null;
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function startMenuMission(menuId) {
+  stopHallAnim();
+  const menu = MENUS.find(m => m.id === menuId);
+  const prog = state.menuProgress[menuId] || 0;
+  const allH = getMenuHanja(menuId);
+  const activeH = allH.filter(h => !state.excludedHanja.includes(h.c));
+  const pool = activeH.length > 0 ? activeH : allH;
+
+  if (prog === 0) {
+    const writeQueue = [];
+    pool.forEach(h => {
+      writeQueue.push({ h, tier: 1 });
+      writeQueue.push({ h, tier: 2 });
+      writeQueue.push({ h, tier: 3 });
+    });
+    mission = {
+      mode: "write",
+      menu,
+      queue: writeQueue,
+      idx: 0,
+      completedStrokes: new Set(),
+      userPaths: [],
+      peekTimer: null,
+      peekActive: false
+    };
+  } else if (prog === 1) {
+    const qs = [];
+    for (let i = 0; i < 10; i++) qs.push({ item: pool[i % pool.length], dir: i % 2 === 0 ? "cToHe" : "heToC" });
+    mission = {
+      mode: "quiz",
+      title: `🥣 2단계 재료 계량 (${menu.name})`,
+      menu,
+      questions: shuffle(qs),
+      idx: 0,
+      correct: 0,
+      shield: getStaffStats().shield,
+      locked: false
+    };
+  } else if (prog === 2) {
+    const qs = [];
+    for (let i = 0; i < 10; i++) qs.push({ item: pool[i % pool.length], dir: "cloze" });
+    mission = {
+      mode: "quiz",
+      title: `♨️ 3단계 오븐 베이킹 (${menu.name})`,
+      menu,
+      questions: shuffle(qs),
+      idx: 0,
+      correct: 0,
+      shield: getStaffStats().shield,
+      locked: false
+    };
+  } else if (prog === 3) {
+    const prevPool = HANJA_BANK.filter(h => state.masteredHanja.includes(h.c));
+    const combined = shuffle([...pool, ...shuffle(prevPool).slice(0, 5)]).slice(0, 8);
+    const qs = combined.map((item, i) => ({ item, dir: i % 3 === 0 ? "cToHe" : i % 3 === 1 ? "heToC" : "cloze" }));
+    const finalWrite = shuffle(pool).slice(0, 2).map(h => ({ h, tier: 3 }));
+    mission = {
+      mode: "examRun",
+      subPhase: "quiz",
+      title: `🍰 4단계 시식회 심사 (${menu.name})`,
+      menu,
+      questions: qs,
+      writeQueue: finalWrite,
+      idx: 0,
+      correct: 0,
+      shield: getStaffStats().shield,
+      locked: false,
+      completedStrokes: new Set(),
+      userPaths: [],
+      peekActive: false
+    };
+  } else {
+    const qs = [];
+    for (let i = 0; i < 8; i++) qs.push({ item: pool[i % pool.length], dir: i % 2 === 0 ? "cloze" : "cToHe" });
+    mission = {
+      mode: "quiz",
+      title: `🍰 정기 손님 맞이 (${menu.name})`,
+      menu,
+      questions: shuffle(qs),
+      idx: 0,
+      correct: 0,
+      shield: getStaffStats().shield,
+      locked: false
+    };
+  }
+
+  document.getElementById("missionOverlay").classList.add("show");
+  renderMission();
+}
+
+function startCrisisMission(type) {
+  stopHallAnim();
+  const learned = HANJA_BANK.filter(h => state.masteredHanja.includes(h.c));
+  const pool = learned.length >= 3 ? learned : HANJA_BANK.slice(0, 5);
+  if (type === "vip_cake") {
+    mission = {
+      mode: "crisisWrite",
+      queue: shuffle(pool).slice(0, 3).map(h => ({ h, tier: 3 })),
+      idx: 0,
+      completedStrokes: new Set(),
+      userPaths: [],
+      peekActive: false
+    };
+  } else {
+    mission = {
+      mode: "crisisQuiz",
+      title: "⭐ 평론가 시식 응대",
+      questions: shuffle(pool).slice(0, 5).map(item => ({ item, dir: "cloze" })),
+      idx: 0,
+      correct: 0,
+      shield: getStaffStats().shield,
+      locked: false
+    };
+  }
+  document.getElementById("missionOverlay").classList.add("show");
+  renderMission();
+}
+
+function closeMission() {
+  window.speechSynthesis && window.speechSynthesis.cancel();
+  document.getElementById("missionOverlay").classList.remove("show");
+  mission = null;
+  renderMain();
+}
+
+function renderMission() {
+  const wrap = document.getElementById("missionWrap");
+  if (mission.mode === "write" || mission.mode === "crisisWrite" || (mission.mode === "examRun" && mission.subPhase === "write")) {
+    renderTouchWriteView(wrap);
+  } else {
+    renderQuizView(wrap);
+  }
+}
+
+// ================= 획순 기반 터치 생크림 데코 쓰기 엔진 =================
+function parseStrokePts(d, scale = 2.6) {
+  return d.trim().split(/\s+/).map(t => {
+    const parts = t.replace(/^[ML]/, "").split(",");
+    return parts.length === 2 ? { x: parseFloat(parts[0]) * scale, y: parseFloat(parts[1]) * scale } : null;
+  }).filter(Boolean);
+}
+
+function samplePolyline(pts, step = 6) {
+  const out = [];
+  for (let i = 1; i < pts.length; i++) {
+    const x1 = pts[i - 1].x, y1 = pts[i - 1].y;
+    const x2 = pts[i].x, y2 = pts[i].y;
+    const dist = Math.hypot(x2 - x1, y2 - y1);
+    const n = Math.max(1, Math.ceil(dist / step));
+    for (let k = 0; k <= n; k++) {
+      const r = k / n;
+      out.push({ x: x1 + (x2 - x1) * r, y: y1 + (y2 - y1) * r });
+    }
+  }
+  return out;
+}
+
+function matchUserStrokeToHanja(userPts, hanjaObj, completedSet) {
+  const tol = 26;
+  let bestIdx = -1, bestScore = 0;
+  hanjaObj.p.forEach((d, idx) => {
+    if (completedSet.has(idx)) return;
+    const targetPts = samplePolyline(parseStrokePts(d, 2.6), 6);
+    if (targetPts.length === 0) return;
+    let userOnTarget = 0;
+    for (const up of userPts) {
+      for (const tp of targetPts) {
+        if (Math.hypot(up.x - tp.x, up.y - tp.y) <= tol) { userOnTarget++; break; }
+      }
+    }
+    let targetCovered = 0;
+    for (const tp of targetPts) {
+      for (const up of userPts) {
+        if (Math.hypot(up.x - tp.x, up.y - tp.y) <= tol) { targetCovered++; break; }
+      }
+    }
+    const prec = userOnTarget / userPts.length;
+    const cov = targetCovered / targetPts.length;
+    if (prec >= 0.45 && cov >= 0.45) {
+      const score = prec * 0.4 + cov * 0.6;
+      if (score > bestScore) { bestScore = score; bestIdx = idx; }
+    }
+  });
+  return bestIdx;
+}
+
+// 터치 경로 위에 핑크·생크림 파이핑 데코 선 그리기
+function drawCreamStroke(ctx, pts, isGoldOrder) {
+  if (pts.length < 2) return;
+  ctx.save();
+  ctx.strokeStyle = isGoldOrder ? "#ff7eb6" : "#64dfdf";
+  ctx.lineWidth = 9;
+  ctx.lineJoin = "round";
+  ctx.lineCap = "round";
+  ctx.beginPath();
+  ctx.moveTo(pts[0].x, pts[0].y);
+  for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x, pts[i].y);
+  ctx.stroke();
+
+  ctx.strokeStyle = "#ffffff";
+  ctx.lineWidth = 3.5;
+  ctx.setLineDash([4, 6]);
+  ctx.beginPath();
+  ctx.moveTo(pts[0].x, pts[0].y);
+  for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x, pts[i].y);
+  ctx.stroke();
+  ctx.restore();
+}
+
+function getExpectedNextStrokeIdx(total, completedSet) {
+  for (let i = 0; i < total; i++) if (!completedSet.has(i)) return i;
+  return -1;
+}
+
+function redrawWriteCanvas(currentStroke = null) {
+  const canvas = document.getElementById("hanjaCanvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  const size = 260;
+  const entry = mission.writeQueue ? mission.writeQueue[mission.idx] : mission.queue[mission.idx];
+  const h = entry.h;
+  const tier = entry.tier;
+
+  ctx.clearRect(0, 0, size, size);
+
+  ctx.strokeStyle = "#361e3d";
+  ctx.lineWidth = 1;
+  ctx.setLineDash([4, 4]);
+  ctx.beginPath();
+  ctx.moveTo(size / 2, 0); ctx.lineTo(size / 2, size);
+  ctx.moveTo(0, size / 2); ctx.lineTo(size, size / 2);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  let guideAlpha = 0;
+  if (tier === 1) guideAlpha = 0.45;
+  else if (tier === 2) guideAlpha = 0.18;
+  else if (tier === 3 && mission.peekActive) guideAlpha = 0.42;
+
+  const nextIdx = getExpectedNextStrokeIdx(h.p.length, mission.completedStrokes);
+
+  if (guideAlpha > 0) {
+    h.p.forEach((d, idx) => {
+      const pts = parseStrokePts(d, 2.6);
+      if (pts.length < 2) return;
+      ctx.save();
+      ctx.strokeStyle = (idx === nextIdx && tier === 1)
+        ? "rgba(255, 209, 102, 0.75)"
+        : `rgba(255, 126, 182, ${guideAlpha})`;
+      ctx.lineWidth = 12;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      ctx.beginPath();
+      ctx.moveTo(pts[0].x, pts[0].y);
+      for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x, pts[i].y);
+      ctx.stroke();
+      ctx.restore();
+    });
+
+    if (tier === 1 || mission.peekActive) {
+      h.p.forEach((d, idx) => {
+        if (mission.completedStrokes.has(idx)) return;
+        const start = parseStrokePts(d, 2.6)[0];
+        const isNext = idx === nextIdx;
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(start.x, start.y, isNext ? 10 : 8, 0, Math.PI * 2);
+        ctx.fillStyle = isNext ? "#ff4d6d" : "#593661";
+        ctx.fill();
+        ctx.lineWidth = 1.5;
+        ctx.strokeStyle = "#ffffff";
+        ctx.stroke();
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "900 10px Arial";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(String(idx + 1), start.x, start.y + 0.5);
+        ctx.restore();
+      });
+    }
+  }
+
+  mission.userPaths.forEach(item => drawCreamStroke(ctx, item.pts, item.isGold));
+
+  if (currentStroke && currentStroke.length > 1) {
+    ctx.save();
+    ctx.strokeStyle = "#ffd166";
+    ctx.lineWidth = 7;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.beginPath();
+    ctx.moveTo(currentStroke[0].x, currentStroke[0].y);
+    for (let i = 1; i < currentStroke.length; i++) ctx.lineTo(currentStroke[i].x, currentStroke[i].y);
+    ctx.stroke();
+    ctx.restore();
+  }
+}
+
+function renderTouchWriteView(wrap) {
+  const qList = mission.writeQueue || mission.queue;
+  const entry = qList[mission.idx];
+  const h = entry.h;
+  const tier = entry.tier;
+
+  const tierLabels = {
+    1: "1/3회차 · 번호(①→②) 순서대로 생크림 데코!",
+    2: "2/3회차 · 흐린 가이드 보고 데코하기",
+    3: "3/3회차 · 백지 기억 암기 데코!"
+  };
+
+  wrap.innerHTML = `
+    <div class="m-top">
+      <button class="abort-btn" onclick="if(confirm('베이킹을 중단할까요?'))closeMission()">← 중단</button>
+      <div class="hud-tag">진행 ${mission.idx + 1} / ${qList.length}</div>
+    </div>
+
+    <div class="write-card">
+      <div class="tier-badge ${tier === 3 ? 't3' : ''}">${tierLabels[tier]}</div>
+      <div class="write-info">
+        <span class="write-hun">${h.he}</span>
+        <span style="font-size:13px; color:var(--pink); font-weight:800;">${mission.completedStrokes.size} / ${h.p.length}획</span>
+      </div>
+      <div class="write-ex">활용 단어: <strong>${h.ex}</strong></div>
+
+      <div class="canvas-box">
+        <canvas id="hanjaCanvas" width="260" height="260"></canvas>
+      </div>
+
+      <div class="write-controls">
+        <button class="ctrl-btn hint-btn" onclick="showStrokeHintModal('${h.c}')">🎬 획순 힌트</button>
+        <button class="ctrl-btn" onclick="speakKo('${h.he}. ${h.ex}')">🔊 소리</button>
+        <button class="ctrl-btn" onclick="clearCurrentCanvas()">↺ 지우기</button>
+        ${tier === 3 ? `<button class="ctrl-btn" onclick="peekBlueprint()">👁️ 레시피 1.5초</button>` : ""}
+      </div>
+    </div>
+    <div class="fb-bar" id="writeFb" style="color:var(--pink);">빨간 숫자 1번 획부터 순서대로 그어보세요!</div>
+  `;
+
+  if (mission.completedStrokes.size === 0) speakKo(h.he);
+  redrawWriteCanvas();
+  bindCanvasEvents();
+}
+
+function clearCurrentCanvas() {
+  mission.completedStrokes = new Set();
+  mission.userPaths = [];
+  redrawWriteCanvas();
+}
+
+function peekBlueprint() {
+  mission.peekActive = true;
+  redrawWriteCanvas();
+  clearTimeout(mission.peekTimer);
+  mission.peekTimer = setTimeout(() => {
+    mission.peekActive = false;
+    redrawWriteCanvas();
+  }, 1500);
+}
+
+function bindCanvasEvents() {
+  const canvas = document.getElementById("hanjaCanvas");
+  if (!canvas) return;
+  let drawing = false, curPts = [];
+
+  function getPos(e) {
+    const rect = canvas.getBoundingClientRect();
+    const cx = e.touches ? e.touches[0].clientX : e.clientX;
+    const cy = e.touches ? e.touches[0].clientY : e.clientY;
+    return { x: ((cx - rect.left) / rect.width) * 260, y: ((cy - rect.top) / rect.height) * 260 };
+  }
+
+  function onStart(e) { e.preventDefault(); drawing = true; curPts = [getPos(e)]; }
+  function onMove(e) { if (!drawing) return; e.preventDefault(); curPts.push(getPos(e)); redrawWriteCanvas(curPts); }
+  function onEnd(e) {
+    if (!drawing) return;
+    drawing = false;
+    if (curPts.length < 2) { redrawWriteCanvas(); return; }
+    let len = 0;
+    for (let i = 1; i < curPts.length; i++) len += Math.hypot(curPts[i].x - curPts[i - 1].x, curPts[i].y - curPts[i - 1].y);
+    if (len < 14) { redrawWriteCanvas(); return; }
+
+    const qList = mission.writeQueue || mission.queue;
+    const targetH = qList[mission.idx].h;
+    const expectedIdx = getExpectedNextStrokeIdx(targetH.p.length, mission.completedStrokes);
+    const matchedIdx = matchUserStrokeToHanja(curPts, targetH, mission.completedStrokes);
+    const fb = document.getElementById("writeFb");
+
+    if (matchedIdx === -1) {
+      playTone("wrong");
+      if (fb) {
+        fb.style.color = "var(--red)";
+        fb.textContent = "⚠️ 선 위치를 벗어났어요! '🎬 획순 힌트'를 눌러 확인해 보세요.";
+      }
+      redrawWriteCanvas();
+      return;
+    }
+
+    const isExact = matchedIdx === expectedIdx;
+    playTone(isExact ? "goldStroke" : "stroke");
+    mission.completedStrokes.add(matchedIdx);
+    mission.userPaths.push({ pts: curPts, isGold: isExact });
+    redrawWriteCanvas();
+
+    const infoSpan = document.querySelector(".write-info span:last-child");
+    if (infoSpan) infoSpan.textContent = `${mission.completedStrokes.size} / ${targetH.p.length}획`;
+
+    if (mission.completedStrokes.size >= targetH.p.length) {
+      playTone("ok");
+      if (!state.masteredHanja.includes(targetH.c)) state.masteredHanja.push(targetH.c);
+      saveState();
+      if (fb) {
+        fb.style.color = "var(--mint)";
+        fb.textContent = `✅ "${targetH.c} (${targetH.he})" 레시피 완성!`;
+      }
+      setTimeout(() => {
+        mission.idx++;
+        mission.completedStrokes = new Set();
+        mission.userPaths = [];
+        mission.peekActive = false;
+        if (mission.idx < qList.length) renderMission();
+        else completeMissionFlow(100);
+      }, 650);
+    } else {
+      const nextAfter = getExpectedNextStrokeIdx(targetH.p.length, mission.completedStrokes);
+      if (fb) {
+        if (isExact) {
+          fb.style.color = "var(--gold)";
+          fb.textContent = `🎯 정확한 순서! ${matchedIdx + 1}획 완료 (다음은 ${nextAfter + 1}획)`;
+        } else {
+          fb.style.color = "var(--pink)";
+          fb.textContent = `🍰 ${matchedIdx + 1}획 완료! (원래 다음 순서는 ${nextAfter + 1}획이에요)`;
+        }
+      }
+    }
+  }
+
+  canvas.addEventListener("pointerdown", onStart);
+  canvas.addEventListener("pointermove", onMove);
+  canvas.addEventListener("pointerup", onEnd);
+  canvas.addEventListener("pointercancel", onEnd);
+}
+
+// ================= 퀴즈 (훈·음 매칭 & 일상 어휘 빈칸) =================
+function renderQuizView(wrap) {
+  const q = mission.questions[mission.idx];
+  const target = q.item;
+  const others = shuffle(HANJA_BANK.filter(x => x.c !== target.c)).slice(0, 3);
+  const choices = shuffle([target, ...others]);
+
+  let promptHtml = "";
+  let isHanjaChoice = false;
+  if (q.dir === "cToHe") {
+    promptHtml = `<div class="quiz-hanja">${target.c}</div><div style="font-size:13px;color:var(--muted);">이 한자의 훈(뜻)과 음(소리)은?</div>`;
+    isHanjaChoice = false;
+  } else if (q.dir === "heToC") {
+    promptHtml = `<div class="quiz-prompt" style="font-size:26px;color:var(--gold);">${target.he}</div><div style="font-size:13px;color:var(--muted);">알맞은 한자를 골라주세요</div>`;
+    isHanjaChoice = true;
+  } else {
+    const qStyled = target.q.replace("[ ? ]", `<span class="blank-slot">?</span>`);
+    promptHtml = `<div style="font-size:12px;color:var(--pink);font-weight:800;">일상 단어 속 한자 찾기</div><div class="quiz-prompt">${qStyled}</div>`;
+    isHanjaChoice = true;
+  }
+
+  wrap.innerHTML = `
+    <div class="m-top">
+      <button class="abort-btn" onclick="if(confirm('중단하고 돌아갈까요?'))closeMission()">← 중단</button>
+      <div class="hud-tag">${mission.title} (${mission.idx + 1}/${mission.questions.length}) · 🛡️${mission.shield || 0}</div>
+    </div>
+    <div class="quiz-card">${promptHtml}</div>
+    <div class="options" id="optBox"></div>
+    <div class="fb-bar" id="qFb"></div>
+  `;
+
+  const box = document.getElementById("optBox");
+  choices.forEach(c => {
+    const btn = document.createElement("button");
+    btn.className = `opt-btn ${isHanjaChoice ? 'hanja-opt' : ''}`;
+    btn.textContent = isHanjaChoice ? `${c.c} (${c.he.split(' ')[1]})` : c.he;
+    btn.onclick = () => {
+      if (mission.locked) return;
+      mission.locked = true;
+      const ok = c.c === target.c;
+      const fb = document.getElementById("qFb");
+      if (ok) {
+        btn.classList.add("correct");
+        playTone("ok");
+        mission.correct++;
+        if (!state.masteredHanja.includes(target.c)) state.masteredHanja.push(target.c);
+        fb.style.color = "var(--mint)";
+        fb.textContent = `✅ 정답! ${target.c} (${target.he}) · ${target.ex}`;
+      } else {
+        btn.classList.add("wrong");
+        playTone("wrong");
+        document.querySelectorAll(".opt-btn").forEach(b => {
+          if (b.textContent.startsWith(isHanjaChoice ? target.c : target.he)) b.classList.add("correct");
+        });
+        if ((mission.shield || 0) > 0) {
+          mission.shield--;
+          mission.correct++; // 요정 직원 실드 방어!
+          fb.style.color = "var(--sky)";
+          fb.textContent = `🧚 요정 직원 실드 발동! 정답: ${target.c} (${target.he})`;
+        } else {
+          fb.style.color = "var(--red)";
+          fb.textContent = `❌ 정답: ${target.c} (${target.he})`;
+        }
+      }
+      saveState();
+      setTimeout(() => {
+        mission.idx++;
+        mission.locked = false;
+        if (mission.idx < mission.questions.length) {
+          renderMission();
+        } else if (mission.mode === "examRun" && mission.subPhase === "quiz") {
+          mission.subPhase = "write";
+          mission.idx = 0;
+          mission.completedStrokes = new Set();
+          mission.userPaths = [];
+          renderMission();
+        } else {
+          const acc = Math.min(100, Math.round((mission.correct / mission.questions.length) * 100));
+          completeMissionFlow(acc);
+        }
+      }, ok ? 750 : 1350);
+    };
+    box.appendChild(btn);
+  });
+}
+
+// ================= 베이킹 완료 & 카페 매출 정산 =================
+function completeMissionFlow(acc) {
+  const intMult = getUpgradeItem("interior").val;
+  const branchMult = getBranchMult();
+  const techTip = getUpgradeItem("tech").val * 4;
+  const serviceBoost = 1 + getUpgradeItem("service").val / 100;
+  const staffBonus = getStaffStats().bonus;
+
+  let stageResultMsg = "";
+  let baseReward = 180;
+  let eventBonus = 0;
+  let penalty = 0;
+
+  if (mission.mode === "crisisWrite" || mission.mode === "crisisQuiz") {
+    if (acc >= 60) {
+      state.activeEvent = null;
+      eventBonus = 240;
+      stageResultMsg = "🎉 특별 손님 응대 대성공! 보너스 +$240";
+    } else {
+      stageResultMsg = "⚠️ 응대 정확도 부족 (60% 이상 필요)";
+    }
+  } else {
+    const m = mission.menu;
+    const curStage = state.menuProgress[m.id] || 0;
+    baseReward = m.price;
+
+    if (curStage < 3) {
+      state.menuProgress[m.id] = curStage + 1;
+      stageResultMsg = `🍰 ${m.name} 레시피 완성도 ${(curStage + 1) * 25}% 달성!`;
+    } else if (curStage === 3) {
+      if (acc >= 80) {
+        state.menuProgress[m.id] = 4;
+        eventBonus = 360;
+        stageResultMsg = `🎊 신메뉴 "${m.name}" 정식 출시! 진열대 등록 (+$360)`;
+      } else {
+        stageResultMsg = `⚠️ 시식회 정확도 ${acc}% (80% 이상 통과 시 출시!)`;
+      }
+    } else {
+      stageResultMsg = `☕ "${m.name}" 손님 맞이 판매 완료!`;
+    }
+
+    if (state.activeEvent === "vip_cake") {
+      baseReward = Math.round(baseReward * 0.5);
+      penalty = 90;
+      stageResultMsg += " · ⚠️ VIP 케이크 미제작 위약금 -$90";
+    } else if (state.activeEvent === "critic") {
+      penalty = 110;
+      stageResultMsg += " · ⚠️ 평론가 미응대 평점 하락 -$110";
+    }
+  }
+
+  const matCost = 35 + getCompletedMenus().length * 8;
+
+  let dailyBonus = 0;
+  let ticketNote = "";
+  const today = getTodayStr();
+  if (state.lastPlayDate !== today) {
+    if (state.lastPlayDate === getYesterdayStr()) state.streakDays++;
+    else state.streakDays = 1;
+    state.lastPlayDate = today;
+    dailyBonus = 200;
+    if (state.streakDays % 3 === 0) {
+      state.vipTickets++;
+      ticketNote = ` · 🎫 ${state.streakDays}일 연속 출석: VIP 찬스권 +1`;
+    }
+  }
+
+  const gross = Math.round(baseReward * intMult * branchMult * serviceBoost) + techTip + staffBonus;
+  const netProfit = gross + eventBonus + dailyBonus - matCost - penalty;
+  state.money = Math.max(0, state.money + netProfit);
+
+  const gainedXp = Math.round(70 * (acc / 100)) + 25;
+  state.xp += gainedXp;
+  state.runsSinceEvent++;
+
+  if (!state.activeEvent && state.masteredHanja.length >= 5 && state.runsSinceEvent >= 3 && Math.random() < 0.7) {
+    state.activeEvent = Math.random() < 0.5 ? "vip_cake" : "critic";
+    state.runsSinceEvent = 0;
+  }
+
+  let leveledUp = false;
+  while (state.xp >= xpNeeded(state.level)) {
+    state.xp -= xpNeeded(state.level);
+    state.level++;
+    leveledUp = true;
+  }
+
+  saveState();
+  playTone("win");
+
+  showModal(`
+    <h2>${leveledUp ? `🎉 카페 LV.${state.level} 레벨업!` : '🍰 카페 영업 · 베이킹 정산'}</h2>
+    <div class="modal-sub">
+      <strong style="color:var(--gold);">${stageResultMsg}</strong><br>
+      정확도 ${acc}% · EXP +${gainedXp}
+      ${dailyBonus > 0 ? `<br><strong style="color:var(--mint);">📅 오늘의 오픈 출석 보상 +$${dailyBonus}${ticketNote}</strong>` : ""}
+    </div>
+    <div class="receipt">
+      <div class="receipt-row"><span>디저트 판매·인테리어·직원 수익</span><span>+$${gross.toLocaleString()}</span></div>
+      ${eventBonus > 0 ? `<div class="receipt-row"><span>신메뉴 출시·특별 보너스</span><span>+$${eventBonus.toLocaleString()}</span></div>` : ""}
+      ${dailyBonus > 0 ? `<div class="receipt-row"><span>일일 오픈 출석 지원금</span><span>+$${dailyBonus}</span></div>` : ""}
+      <div class="receipt-row neg"><span>생크림·과일 재료비</span><span>-$${matCost}</span></div>
+      ${penalty > 0 ? `<div class="receipt-row neg"><span>예약 취소·평점 페널티</span><span>-$${penalty}</span></div>` : ""}
+      <div class="receipt-row"><span>최종 순수익</span><span>${netProfit >= 0 ? '💰 +$' : '📉 -$'}${Math.abs(netProfit).toLocaleString()}</span></div>
+    </div>
+    <button class="modal-btn" onclick="closeModal();closeMission();">확인</button>
+  `);
+}
+
+// ================= ⚙️ 부모님 관리자 모드 =================
+let adminState = null;
+
+function openAdmin() {
+  stopHallAnim();
+  adminState = {
+    phase: "menu",
+    menuId: "m1",
+    callMode: "heToC",
+    queue: [],
+    idx: 0,
+    peek: false,
+    results: {}
+  };
+  document.getElementById("missionOverlay").classList.add("show");
+  renderAdmin();
+}
+
+function renderAdmin() {
+  const wrap = document.getElementById("missionWrap");
+  if (adminState.phase === "menu") {
+    const mHanja = adminState.menuId === "all" ? HANJA_BANK : getMenuHanja(adminState.menuId);
+    const active = mHanja.filter(h => !state.excludedHanja.includes(h.c));
+    wrap.innerHTML = `
+      <div class="m-top">
+        <button class="abort-btn" onclick="closeMission()">← 아이 화면으로</button>
+        <span style="font-size:13px; font-weight:800; color:var(--gold);">⚙️ 부모님 관리자 모드</span>
+      </div>
+      <div class="card">
+        <div style="font-size:13px; font-weight:800; color:var(--pink); margin-bottom:6px;">1. 메뉴(한자) 선택 & 제외 설정</div>
+        <select style="width:100%;padding:8px;border-radius:8px;background:#46294d;color:#fff;border:1px solid #754680;font-weight:800;" onchange="adminState.menuId=this.value;renderAdmin();">
+          ${MENUS.map(m => `<option value="${m.id}" ${adminState.menuId===m.id?'selected':''}>${m.name} (${m.grade} · 5자)</option>`).join("")}
+          <option value="all" ${adminState.menuId==='all'?'selected':''}>전체 100자</option>
+        </select>
+        <div class="chip-wrap">
+          ${mHanja.map(h => {
+            const ex = state.excludedHanja.includes(h.c);
+            return `<button class="w-chip ${ex?'excluded':''}" onclick="toggleExHanja('${h.c}')">${h.c} (${h.he})</button>`;
+          }).join("")}
+        </div>
+      </div>
+      <div class="card">
+        <div style="font-size:13px; font-weight:800; color:var(--mint); margin-bottom:6px;">2. 🎙️ 종이 받아쓰기용 랜덤 한자 불러주기</div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-bottom:10px;">
+          <button class="ctrl-btn" style="${adminState.callMode==='heToC'?'border-color:var(--mint);color:#fff;':''}" onclick="adminState.callMode='heToC';renderAdmin();">훈·음 불러주기</button>
+          <button class="ctrl-btn" style="${adminState.callMode==='exToC'?'border-color:var(--mint);color:#fff;':''}" onclick="adminState.callMode='exToC';renderAdmin();">활용 단어 불러주기</button>
+        </div>
+        <button class="primary-btn" onclick="startAdminDictation()">🎲 랜덤 한자 불러주기 시작 (${active.length}자)</button>
+      </div>
+      <div class="card" style="display:flex; justify-content:space-between; align-items:center;">
+        <span style="font-size:12px; color:var(--muted);">전체 카페 기록 초기화</span>
+        <button class="ctrl-btn" style="color:var(--red);" onclick="if(confirm('모든 카페 기록을 초기화할까요?')){localStorage.removeItem('hanja_sweet_cafe_v1');state=JSON.parse(JSON.stringify(DEFAULT_STATE));closeMission();}">초기화</button>
+      </div>
+    `;
+  } else if (adminState.phase === "calling") {
+    const item = adminState.queue[adminState.idx];
+    const isLast = adminState.idx === adminState.queue.length - 1;
+    wrap.innerHTML = `
+      <div class="m-top">
+        <button class="abort-btn" onclick="adminState.phase='menu';renderAdmin();">← 설정</button>
+        <span style="font-size:12px; font-weight:800; color:var(--gold);">🎲 ${adminState.idx + 1} / ${adminState.queue.length}문제</span>
+      </div>
+      <div class="write-card">
+        <div class="caller-shield">
+          ${adminState.peek
+            ? `<div style="font-size:54px;font-weight:900;color:var(--gold);font-family:'Batang',serif;">${item.c}</div>
+               <div style="font-size:18px;font-weight:800;color:#fff;">${item.he} (${item.p.length}획)</div>
+               <div style="font-size:12px;color:var(--pink);margin-top:4px;">${item.ex}</div>`
+            : `<div style="font-size:32px;margin-bottom:4px;">🙈</div>
+               <div style="font-size:12px;color:var(--muted);">정답 한자 가림막 (종이에 한자를 써보세요)</div>`
+          }
+        </div>
+        <button class="primary-btn" style="background:var(--pink);color:#2b0f22;margin-bottom:8px;" onclick="callAdminHanja()">🔊 다시 불러주기</button>
+        <button class="primary-btn" style="margin-bottom:8px;" onclick="nextAdminHanja()">${isLast ? '✅ 시험 끝 · 채점하기' : '다음 한자 불러주기 ➡'}</button>
+        <button class="ctrl-btn" style="width:100%;" onclick="adminState.peek=!adminState.peek;renderAdmin();">${adminState.peek ? '🙈 정답 가리기' : '👁️ 어른용 정답 살짝 보기'}</button>
+      </div>
+    `;
+  } else {
+    const wrongCnt = adminState.queue.filter(h => !adminState.results[h.c]).length;
+    wrap.innerHTML = `
+      <div class="m-top">
+        <button class="abort-btn" onclick="closeMission()">← 닫기</button>
+        <span style="font-size:13px; font-weight:800; color:var(--gold);">📝 한자 받아쓰기 채점</span>
+      </div>
+      <div class="card">
+        <div style="font-size:13px; color:var(--muted); margin-bottom:8px;">종이에서 틀린 한자만 터치해 ❌ 틀림으로 표시하세요.</div>
+        <div style="max-height:50dvh; overflow-y:auto;">
+          ${adminState.queue.map((h, i) => {
+            const ok = adminState.results[h.c];
+            return `
+              <div class="grade-row">
+                <div><strong style="font-size:20px;color:var(--gold);margin-right:6px;">${h.c}</strong><span style="font-size:14px;">${i + 1}. ${h.he}</span></div>
+                <button class="grade-toggle ${ok?'ok':'ng'}" onclick="adminState.results['${h.c}']=!adminState.results['${h.c}'];renderAdmin();">${ok ? '⭕ 맞음' : '❌ 틀림'}</button>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      </div>
+      ${wrongCnt > 0 ? `<button class="primary-btn" style="background:var(--red);color:#fff;margin-bottom:8px;" onclick="retestAdminHanja()">🔁 틀린 ${wrongCnt}자만 재시험</button>` : ""}
+      <button class="primary-btn" onclick="finishAdminHanja()">💰 채점 완료 & 코인 지급</button>
+    `;
+  }
+}
+
+function toggleExHanja(c) {
+  if (state.excludedHanja.includes(c)) state.excludedHanja = state.excludedHanja.filter(x => x !== c);
+  else state.excludedHanja.push(c);
+  saveState();
+  renderAdmin();
+}
+function startAdminDictation() {
+  const mHanja = adminState.menuId === "all" ? HANJA_BANK : getMenuHanja(adminState.menuId);
+  const active = mHanja.filter(h => !state.excludedHanja.includes(h.c));
+  if (active.length === 0) { alert("포함된 한자가 없습니다!"); return; }
+  adminState.queue = shuffle(active);
+  adminState.idx = 0;
+  adminState.peek = false;
+  adminState.results = {};
+  adminState.queue.forEach(h => { adminState.results[h.c] = true; });
+  adminState.phase = "calling";
+  renderAdmin();
+  callAdminHanja();
+}
+function callAdminHanja() {
+  const item = adminState.queue[adminState.idx];
+  if (!item) return;
+  if (adminState.callMode === "heToC") speakKo(`${adminState.idx + 1}번. ${item.he}. ${item.he}`, 0.85);
+  else speakKo(`${adminState.idx + 1}번. ${item.he}. 활용 단어: ${item.ex}`, 0.85);
+}
+function nextAdminHanja() {
+  adminState.peek = false;
+  if (adminState.idx < adminState.queue.length - 1) {
+    adminState.idx++;
+    renderAdmin();
+    callAdminHanja();
+  } else {
+    adminState.phase = "grading";
+    renderAdmin();
+  }
+}
+function retestAdminHanja() {
+  const wrongList = adminState.queue.filter(h => !adminState.results[h.c]);
+  adminState.queue = shuffle(wrongList);
+  adminState.idx = 0;
+  adminState.peek = false;
+  adminState.results = {};
+  adminState.queue.forEach(h => { adminState.results[h.c] = true; });
+  adminState.phase = "calling";
+  renderAdmin();
+  callAdminHanja();
+}
+function finishAdminHanja() {
+  const okCnt = adminState.queue.filter(h => adminState.results[h.c]).length;
+  state.money += okCnt * 30;
+  saveState();
+  playTone("win");
+  closeMission();
+}
+
+renderMain();
+</script>
+</body>
+</html>
